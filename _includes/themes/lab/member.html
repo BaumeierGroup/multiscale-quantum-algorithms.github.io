@@ -18,8 +18,9 @@
 			</div>
 			<br/>
 			<div class="smallhead">
-				{{ member.position }}
+				{% include team/position.html member=member %}
 			</div>
+			{% include team/position-switch.html %}
 			{% if member.visitor == true %}
 			<p class="note">Visitor from {{ member.homeinst }}</p>
 			{% endif %}

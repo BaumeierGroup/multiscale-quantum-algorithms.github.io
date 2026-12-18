@@ -2,6 +2,7 @@
 layout: member
 title: "Sara Giarrusso"
 position: Assistant Professor
+order: 1
 nickname: Sara
 handle: sara
 email: s.giarrusso1@tue.nl

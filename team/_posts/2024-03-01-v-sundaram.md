@@ -7,9 +7,10 @@ handle: sundaram
 email: v.sundaram@tue.nl
 twitter: sundaram_vivek
 github: sundaramvivek10
-scholar: -qMmbzsoAAAAJ
+scholar: JtZJbw8AAAAJ
 image: /assets/images/team/v-sundaram-2022.jpg
 alum: true
+graduated: 2024
 thesis: Excitons in Polymer-Fullerene Morphologies - Multiscale Modeling, Implementation and Application
 thesis-pdf: https://pure.tue.nl/ws/files/318073717/20240227_Sundaram_hf.pdf
 ---

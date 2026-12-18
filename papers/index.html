@@ -7,8 +7,8 @@ navorder: 3
 ---
 {% include JB/setup %}
 <style>
-  .pub-years { margin: 10px 0 25px; }
-  .pub-years a { margin-right: 10px; }
+  .pub-years { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 10px 0 20px; }
+  .pub-years a { white-space: nowrap; }
   .pub-filter { max-width: 420px; margin-bottom: 10px; }
   .pub-year { margin: 35px 0 10px; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
   .pub { display: flex; gap: 18px; padding: 14px 0; border-bottom: 1px solid #f0f0f0; }
@@ -33,7 +33,9 @@ navorder: 3
 {% assign years = site.categories.papers | group_by: "year" | sort: "name" | reverse %}
 
 <div class="pub-years note">
-  {% for y in years %}<a class="off" href="#y{{ y.name }}">{{ y.name }}</a>{% endfor %}
+  {% for y in years %}
+  <a class="off" href="#y{{ y.name }}">{{ y.name }}</a>
+  {% endfor %}
 </div>
 <div class="pub-chips" role="group" aria-label="Filter by topic">
   <button type="button" class="pub-chip active" data-tag="">All <span class="n">{{ site.categories.papers.size }}</span></button>

@@ -1,0 +1,73 @@
+# Former master and bachelor students, newest first. One entry per thesis.
+# Fields: name, title, year, pdf (optional; path or URL).
+
+master:
+  - name: "Finn Sherry"
+    title: "Self-healing of comb polymer vitrimers"
+    year: 2023
+    pdf: /assets/pdfs/master/Finn_Sherry_MSc_Graduation_Final_with_links.pdf
+  - name: "Quinten van Wanrooij"
+    title: "Optimization of Multilevel ∆-Quantum Machine Learning Based on Neural Networks"
+    year: 2022
+    pdf: /assets/pdfs/master/Wanrooij_Q.pdf
+  - name: "Robin Persoons"
+    title: "Using the Variational Quantum Eigensolver to go from Hartree-Fock to Full Configuration Interaction using a Hartree-Fock Superposition method on the H2O molecule"
+    year: 2021
+    pdf: /assets/pdfs/master/0903095_Persoons_R.D.L._MSc_thesis_MAP.pdf
+  - name: "Ruben Gerritsen"
+    title: "Multiscale Modelling of Transient Absorption in Disordered Organic Molecular Systems"
+    year: 2020
+    pdf: /assets/pdfs/master/Gerritsen_R..pdf
+  - name: "Julian Zeller"
+    title: "Evaluation of the Self-Consistent Sternheimer Method in a Localized Basis"
+    year: 2020
+    pdf: /assets/pdfs/master/Zeller_J..pdf
+  - name: "Javier Sijen"
+    title: "Self-Energy and Self-Consistency Within Many-Body Perturbation Theory"
+    year: 2020
+    pdf: /assets/pdfs/master/Sijen_J.pdf
+
+bachelor:
+  - name: "Thomas Gijsbers"
+    title: "The Effect of Electrode Extended KMC Simulations for Disordered Organic Semiconductors"
+    year: 2024
+  - name: "Thijs Vernooij"
+    title: "Creation of a Nudged Elastic Band method to determine the activation energy using least-energy reaction paths"
+    year: 2024
+    pdf: /assets/pdfs/bachelor/BEP_Vernooij.pdf
+  - name: "Marijn Koot"
+    title: "Numerical optimization methods applied to molecular geometries"
+    year: 2023
+    pdf: /assets/pdfs/bachelor/Marijn_BEP.pdf
+  - name: "Nakshatra Rishi"
+    title: "Metadynamics: Exploring Potential Energy Landscapes through Langevin Dynamics with the Milstein Scheme"
+    year: 2023
+    pdf: /assets/pdfs/bachelor/BEP___Nakshatra___Final_Version.pdf
+  - name: "Anne-Wil van den Heuvel"
+    title: "Automated methods for multiscale modeling"
+    year: 2023
+    pdf: /assets/pdfs/bachelor/BEP_AWvdH.pdf
+  - name: "Rogier Venderbosch"
+    title: "Analysis of a generalised local-density approximation in density-functional theory"
+    year: 2022
+    pdf: /assets/pdfs/bachelor/Thesis_BTW_Venderbosch.pdf
+  - name: "Allard van Belois"
+    title: "KMC modelling of light induced halide segregation in perovskite solar cells"
+    year: 2021
+    pdf: /assets/pdfs/bachelor/Belois.pdf
+  - name: "Bram Luttik"
+    title: "An Introductory Mathematical Overview of the Schrödinger Model of Quantum Mechanics"
+    year: 2021
+    pdf: /assets/pdfs/bachelor/Luttik.pdf
+  - name: "Lieke Verhoeven"
+    title: "Coarse-graining of density functional theory"
+    year: 2019
+    pdf: /assets/pdfs/bachelor/BEP.Lieke.Verhoeven.pdf
+  - name: "Marleen Roozen"
+    title: "Numerical simulation of single-carrier electron dynamics using a master-equation"
+    year: 2019
+    pdf: /assets/pdfs/bachelor/Numerical_simulation_of_Single_Carrier_Electron_Dynamics_Using_a_Master_Equation._Marleen.Roozen.pdf
+  - name: "Rutger Biezemans"
+    title: "Mathematical analysis of generalized mode-coupling theory and numerical exploration of super-strong glass formation"
+    year: 2018
+    pdf: /assets/pdfs/bachelor/BEP_MCT_Rutger_Biezemans.pdf

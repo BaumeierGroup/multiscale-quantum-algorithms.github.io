@@ -2,7 +2,7 @@
 layout: member
 title: "Georgios Skantzaris"
 position: University Teacher
-nickname: Gerogios
+nickname: Georgios
 handle: georgios
 email: g.skantzaris@tue.nl
 image: /assets/images/team/g-skantzaris-2025.jpg

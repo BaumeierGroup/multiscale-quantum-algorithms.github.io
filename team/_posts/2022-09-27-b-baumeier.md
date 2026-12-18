@@ -3,6 +3,8 @@ layout: member
 title: "Björn Baumeier"
 author_names: ["B. Baumeier", "Bjoern Baumeier"]
 position: Associate Professor
+next_position: Full Professor
+next_position_from: 2027-01-01
 nickname: Björn
 handle: baumeier
 email: b.baumeier@tue.nl

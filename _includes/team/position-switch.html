@@ -1,0 +1,9 @@
+<script>
+  (function () {
+    var today = new Date(); var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+    var t = today.getFullYear() + '-' + pad(today.getMonth() + 1) + '-' + pad(today.getDate());
+    document.querySelectorAll('.js-position').forEach(function (el) {
+      if (t >= el.getAttribute('data-from')) { el.textContent = el.getAttribute('data-next'); }
+    });
+  })();
+</script>

@@ -1,0 +1,14 @@
+{%- assign m = include.member -%}
+<div class="team-card">
+  <a href="{{ m.url }}" class="team-photo-link"><img class="team-photo" src="{{ m.image }}" alt="{{ m.title }}" loading="lazy"></a>
+  <div class="team-name"><a class="off" href="{{ m.url }}">{{ m.title }}</a></div>
+  {%- if m.alum -%}
+  <div class="team-role">PhD {{ m.graduated }}{% if m.visitor %} · {% if m.visitor_note %}{{ m.visitor_note }}{% else %}visiting from {{ m.homeinst }}{% endif %}{% endif %}</div>
+  {%- if m.thesis -%}
+  <div class="team-thesis">{% if m.thesis-pdf %}<a class="off" href="{{ m.thesis-pdf }}"><em>{{ m.thesis }}</em> <i class="fa fa-file-pdf-o"></i></a>{% else %}<em>{{ m.thesis }}</em>{% endif %}</div>
+  {%- endif -%}
+  {%- else -%}
+  <div class="team-role">{% include team/position.html member=m %}</div>
+  {%- if m.visitor %}<div class="team-role">Visiting from {{ m.homeinst }}</div>{% endif -%}
+  {%- endif -%}
+</div>

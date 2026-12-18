@@ -1,0 +1,11 @@
+{%- comment -%}
+Shows a member's position. If the member has `next_position` and `next_position_from` (YYYY-MM-DD),
+the new title is used once that date is reached: at build time via site.time, and in the visitor's
+browser via the small script in _includes/team/position-switch.html (so no rebuild is needed on the day).
+{%- endcomment -%}
+{%- assign m = include.member -%}
+{%- if m.next_position and m.next_position_from -%}
+  {%- assign now_s = site.time | date: "%Y-%m-%d" -%}
+  {%- assign from_s = m.next_position_from | date: "%Y-%m-%d" -%}
+  {%- if now_s >= from_s -%}{{ m.next_position }}{%- else -%}<span class="js-position" data-next="{{ m.next_position | escape }}" data-from="{{ from_s }}">{{ m.position }}</span>{%- endif -%}
+{%- else -%}{{ m.position }}{%- endif -%}
