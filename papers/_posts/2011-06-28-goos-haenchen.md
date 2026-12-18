@@ -10,7 +10,8 @@ issue: 16
 pages: "15482"
 authors: "Felix Huerkamp, Tamara A. Leskova, Alexei A. Maradudin, and Björn Baumeier"
 image: /assets/images/papers/goos-haenchen.png
-svgimage: /assets/images/papers/goos-haenchen.svg
+svgimage:
+thumb: /assets/images/papers/thumbs/goos-haenchen.jpg
 redirect_from:
 fulltext: https://opg.optica.org/oe/fulltext.cfm?uri=oe-19-16-15483&id=221154
 pdflink: /assets/pdfs/oe-19-16-15483.pdf

@@ -11,6 +11,7 @@ pages: "224203"
 authors: "Gianluca Tirimbo, O. Nagaoka, S. Fukushima, Clint van Hoesel, Hiroyuki Yoshida, Reinder Coehoorn, and Björn Baumeier"
 image: /assets/images/papers/tirimbo-electron-affinity-2025.png
 svgimage: /assets/images/papers/tirimbo-electron-affinity-2025.svg
+thumb: /assets/images/papers/thumbs/electron-affinity-II.jpg
 redirect_from:
 fulltext: https://journals.aps.org/prb/abstract/10.1103/6gh2-8lb8
 pdflink: /assets/pdfs/tirimbo-electron-affinity-2025.pdf

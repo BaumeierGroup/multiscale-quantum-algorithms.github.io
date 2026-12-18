@@ -11,6 +11,7 @@ pages: "3104"
 authors: "Björn Baumeier, Denis Andrienko, Michael Rohlfing"
 image: /assets/images/papers/excitations-push-pull.png
 svgimage: /assets/images/papers/excitations-push-pull.svg
+thumb: /assets/images/papers/thumbs/electronic-excitations-push-pull.jpg
 redirect_from:
 fulltext: https://pubs.acs.org/doi/10.1021/ct500479f
 pdflink:

@@ -3,9 +3,11 @@
 # - slug:     anchor on the Research page (/projects/#slug)
 # - research: true  -> shown as a research line on the Research page
 # - summary:  short description shown on the Research page
+# - color:    used for the text tile of papers without a picture
 # Order here = order of the filter chips and of the research lines.
 
 - name: "GW-BSE & excited states"
+  color: "#3b6fb6"
   slug: gw-bse
   research: true
   summary: >-
@@ -15,6 +17,7 @@
     between excitations. Much of this work is implemented in VOTCA-XTP.
 
 - name: "Embedding (QM/MM)"
+  color: "#7a5cc2"
   slug: embedding
   research: true
   summary: >-
@@ -23,6 +26,7 @@
     projection-based quantum–quantum and quantum–quantum–classical approaches.
 
 - name: "Charge transport"
+  color: "#d9822b"
   slug: charge-transport
   research: true
   summary: >-
@@ -31,6 +35,7 @@
     to kinetic Monte Carlo, graph-based analysis of transport networks, and comparison with experiment.
 
 - name: "Electronic-structure theory"
+  color: "#2f8f83"
   slug: electronic-structure
   research: true
   summary: >-
@@ -39,6 +44,7 @@
     many-body wavefunctions.
 
 - name: "Mathematics & stochastics"
+  color: "#5b6b7a"
   slug: mathematics
   research: true
   summary: >-
@@ -47,6 +53,7 @@
     uncertainty quantification) so that simulations are both rigorous and efficient.
 
 - name: "Machine learning"
+  color: "#c2457a"
   slug: machine-learning
   research: true
   summary: >-
@@ -54,6 +61,7 @@
     quasiparticle energies, and develop molecular representations that are suited to learning.
 
 - name: "Polymers & soft matter"
+  color: "#4f9a3a"
   slug: soft-matter
   research: true
   summary: >-
@@ -62,9 +70,11 @@
     the morphologies for our electronic-structure calculations.
 
 - name: "Software"
+  color: "#8a6d3b"
   slug: software
   research: false
 
 - name: "Plasmonics & optics"
+  color: "#b8860b"
   slug: plasmonics
   research: false

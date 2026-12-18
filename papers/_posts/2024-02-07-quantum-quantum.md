@@ -11,6 +11,7 @@ pages: "5451"
 authors: "Vivek Sundaram, Björn Baumeier"
 image: /assets/images/papers/quantum-quantum.png
 svgimage: /assets/images/papers/quantum-quantum.svg
+thumb: /assets/images/papers/thumbs/quantum-quantum.jpg
 redirect_from:
 fulltext: https://pubs.acs.org/doi/full/10.1021/acs.jctc.4c00163
 pdflink: /assets/pdfs/sundaram-quantum-quantum-2024.pdf

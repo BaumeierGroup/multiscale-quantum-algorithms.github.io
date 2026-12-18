@@ -11,6 +11,7 @@ pages: "11702"
 authors: "Thorsten Vehoff, Björn Baumeier, Alessandro Troisi, and Denis Andrienko"
 image: /assets/images/papers/charge-transport.png
 svgimage: /assets/images/papers/charge-transport.svg
+thumb: /assets/images/papers/thumbs/charge-transport.jpg
 redirect_from:
 fulltext: https://pubs.acs.org/doi/10.1021/ja104380c
 pdflink:

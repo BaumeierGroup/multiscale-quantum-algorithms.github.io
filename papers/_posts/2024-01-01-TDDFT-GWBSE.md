@@ -9,8 +9,10 @@ volume: 4
 issue:
 pages: "84-115"
 authors: "Wouter Scharpach, Zhongquan Chen, Vivek Sundaram, Björn Baumeier"
-image: /assets/images/papers/TDDFT-GWBSE.png
-svgimage: /assets/images/papers/TDDFT-GWBSE.svg
+image: /assets/images/papers/TDDFT-GWBSE.jpg
+svgimage:
+thumb: /assets/images/papers/thumbs/TDDFT-GWBSE.jpg
+journal_short: "Comprehensive Comput. Chem."
 redirect_from:
 fulltext: https://www.sciencedirect.com/science/article/pii/B9780128219782000222
 pdflink:

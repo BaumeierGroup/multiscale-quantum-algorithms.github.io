@@ -11,6 +11,7 @@ pages: "2643"
 authors: "Swapnil Baral, Matthew Phillips, Han Yan, Joseph Avenso, Lars Gundlach, Björn Baumeier, Edward Lyman"
 image: /assets/images/papers/ultrafast-formation-charge-transfer.png
 svgimage: /assets/images/papers/ultrafast-formation-charge-transfer.svg
+thumb: /assets/images/papers/thumbs/ultrafast-formation-charge-transfer.jpg
 redirect_from:
 fulltext: https://pubs.acs.org/doi/full/10.1021/acs.jpcb.0c00121
 pdflink:

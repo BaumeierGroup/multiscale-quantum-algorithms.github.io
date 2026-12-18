@@ -11,6 +11,7 @@ pages: "3560"
 authors: "Vivek Sundaram and Björn Baumeier"
 image: /assets/images/papers/dichotomous-exciton-conversion-2025.png
 svgimage: /assets/images/papers/dichotomous-exciton-conversion-2025.svg
+thumb: /assets/images/papers/thumbs/dichotomous-exciton-conversion.jpg
 redirect_from:
 fulltext: https://pubs.acs.org/jpcbfk/article/130/12/3560/5073763/Dichotomous-Initial-Exciton-Conversion-at-a
 pdflink: /assets/pdfs/sundaram-dichotomous-2026.pdf

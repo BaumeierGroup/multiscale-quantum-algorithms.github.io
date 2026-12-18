@@ -11,6 +11,7 @@ pages: "879"
 authors: "Onur Caylak, Björn Baumeier"
 image: /assets/images/papers/excited-state-geometry-optimization.png
 svgimage: /assets/images/papers/excited-state-geometry-optimization.svg
+thumb: /assets/images/papers/thumbs/excited-state-geometry-optimization.jpg
 redirect_from:
 fulltext: https://pubs.acs.org/doi/10.1021/acs.jctc.0c01099
 pdflink: /assets/pdfs/caylak-baumeier-excited-state-geometry-optimization-2021.pdf

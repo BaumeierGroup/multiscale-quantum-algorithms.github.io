@@ -11,6 +11,7 @@ pages: "6052"
 authors: "Manuel Schrader, Roland Fitzner, Moritz Hein, Chris Elschner, Björn Baumeier, Karl Leo, Moritz Riede, Peter Bäuerle, and Denis Andrienko"
 image: /assets/images/papers/comparative-study.png
 svgimage: /assets/images/papers/comparative-study.svg
+thumb: /assets/images/papers/thumbs/comparative-study.jpg
 redirect_from:
 fulltext: https://pubs.acs.org/doi/10.1021/ja300851q
 pdflink:

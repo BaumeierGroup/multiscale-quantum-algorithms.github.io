@@ -11,6 +11,7 @@ pages: "03LT01"
 authors: "Onur Caylak, Björn Baumeier, O. Anatole von Lilienfeld"
 image: /assets/images/papers/wasserstein-metric.png
 svgimage: /assets/images/papers/wasserstein-metric.svg
+thumb: /assets/images/papers/thumbs/wasserstein-metric.jpg
 redirect_from:
 fulltext: https://iopscience.iop.org/article/10.1088/2632-2153/aba048
 pdflink: /assets/pdfs/caylak-baumeier-lilienfeld-wasserstein-metric-2020.pdf

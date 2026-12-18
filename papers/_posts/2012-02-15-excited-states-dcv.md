@@ -9,8 +9,9 @@ volume: 8
 issue: 3
 pages: "997"
 authors: "Björn Baumeier, Denis Andrienko, Yuchen Ma, Michael Rohlfing"
-image: /assets/images/papers/excited-states-dcv.png
-svgimage: /assets/images/papers/excited-states-dcv.svg
+image: /assets/images/papers/excited-states-dcv.jpg
+svgimage:
+thumb: /assets/images/papers/thumbs/excited-states-dcv.jpg
 redirect_from:
 fulltext: https://pubs.acs.org/doi/10.1021/ct2008999
 pdflink:

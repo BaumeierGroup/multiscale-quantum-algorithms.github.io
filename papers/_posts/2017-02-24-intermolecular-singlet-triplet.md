@@ -11,6 +11,7 @@ pages: "1584"
 authors: "Jens Wehner and Björn Baumeier"
 image: /assets/images/papers/wehner-intermolecular-singlet-triplet.png
 svgimage: /assets/images/papers/wehner-intermolecular-singlet-triplet.svg
+thumb: /assets/images/papers/thumbs/intermolecular-singlet-triplet.jpg
 redirect_from: /papers/paper/intemolecular-singlet-triplet/
 fulltext: https://pubs.acs.org/doi/10.1021/acs.jctc.6b00935
 pdflink: assets/pdfs/wehner-electronic-excitations-votca-xtp.pdf

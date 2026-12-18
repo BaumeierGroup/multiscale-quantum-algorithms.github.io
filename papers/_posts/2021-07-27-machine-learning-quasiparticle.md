@@ -11,6 +11,7 @@ pages: "4891"
 authors: "Onur Caylak, Björn Baumeier"
 image: /assets/images/papers/machine-learning-quasiparticle.png
 svgimage: /assets/images/papers/machine-learning-quasiparticle.svg
+thumb: /assets/images/papers/thumbs/machine-learning-quasiparticle.jpg
 redirect_from:
 fulltext: https://pubs.acs.org/doi/full/10.1021/acs.jctc.1c00520
 pdflink: /assets/pdfs/caylak-baumeier-machine-learning-quasiparticle-2021.pdf

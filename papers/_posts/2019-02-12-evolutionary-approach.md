@@ -11,6 +11,7 @@ pages: "1777"
 authors: "Onur Caylak, Anil Yaman*, and Björn Baumeier"
 image: /assets/images/papers/caylak-evolutionary-approach.png
 svgimage: /assets/images/papers/caylak-evolutionary-approach.svg
+thumb: /assets/images/papers/thumbs/evolutionary-approach.jpg
 redirect_from:
 fulltext: https://pubs.acs.org/doi/full/10.1021/acs.jctc.8b01285
 pdflink: /assets/pdfs/caylak-evolutionary-approach.pdf

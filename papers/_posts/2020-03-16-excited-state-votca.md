@@ -9,8 +9,9 @@ volume: 152
 issue: 11
 pages: "114103"
 authors: "Gianluca Tirimbo, Vivek Sundaram, Onur Caylak, Wouter Scharpach, Javier Sijen, Christoph Junghans, Joshua Brown, Felipe Zapata Ruiz, Nicolas Renaud, Jens Wehner, Björn Baumeier"
-image: /assets/images/papers/excited-state-votca.png
-svgimage: /assets/images/papers/excited-state-votca.svg
+image: /assets/images/papers/excited-state-votca.jpg
+svgimage:
+thumb: /assets/images/papers/thumbs/excited-state-votca.jpg
 redirect_from:
 fulltext: https://aip.scitation.org/doi/10.1063/1.5144277
 pdflink:

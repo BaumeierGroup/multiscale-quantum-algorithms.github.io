@@ -11,6 +11,7 @@ pages: "1912638"
 authors: "Gianluca Tirimbo, Björn Baumeier"
 image: /assets/images/papers/ab-initio-excitons.png
 svgimage: /assets/images/papers/ab-initio-excitons.svg
+thumb: /assets/images/papers/thumbs/ab-initio-modeling-excitons.jpg
 redirect_from:
 fulltext: https://www.tandfonline.com/doi/full/10.1080/23746149.2021.1912638
 pdflink: /assets/pdfs/tirimbo-baumeier-ab-initio-excitons-2021.pdf

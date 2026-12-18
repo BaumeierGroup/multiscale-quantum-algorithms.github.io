@@ -11,6 +11,7 @@ pages: "9171"
 authors: "Michael Meister, Björn Baumeier, Neil Pschirer, Rüdiger Sens, Ingmar Bruder, Frédéric Laquai, Denis Andrienko, and Ian A. Howard"
 image: /assets/images/papers/observing-charge-dynamics.png
 svgimage: /assets/images/papers/observing-charge-dynamics.svg
+thumb: /assets/images/papers/thumbs/observing-charge-dynamics.jpg
 redirect_from:
 fulltext: hhttps://pubs.acs.org/doi/abs/10.1021/jp403268c
 pdflink:

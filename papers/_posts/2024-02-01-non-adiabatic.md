@@ -11,6 +11,7 @@ pages: "4605"
 authors: "Gianluca Tirimbo, Björn Baumeier"
 image: /assets/images/papers/non-adiabatic.png
 svgimage: /assets/images/papers/non-adiabatic.svg
+thumb: /assets/images/papers/thumbs/non-adiabatic.jpg
 redirect_from:
 fulltext: https://pubs.acs.org/doi/10.1021/acs.jctc.4c00142
 pdflink: /assets/pdfs/tirimbo-non-adiabatic-2024.pdf

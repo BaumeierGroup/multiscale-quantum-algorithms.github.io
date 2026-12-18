@@ -11,6 +11,7 @@ pages: "13818"
 authors: "Falk May, Mustapha Al-Helwi, Björn Baumeier, Wolfgang Kowalsky, Evelyn Fuchs, Christian Lennartz, and Denis Andrienko"
 image: /assets/images/papers/design-rules.png
 svgimage: /assets/images/papers/design-rules.svg
+thumb: /assets/images/papers/thumbs/design-rules.jpg
 redirect_from:
 fulltext: https://pubs.acs.org/doi/10.1021/ja305310r
 pdflink:

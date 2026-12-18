@@ -11,6 +11,7 @@ pages: "031301"
 authors: "Peter Schürger, Sara Giarrusso, Federica Agostini"
 image: /assets/images/papers/exact-factorization.png
 svgimage:
+thumb: /assets/images/papers/thumbs/exact-factorization.jpg
 redirect_from:
 fulltext: https://doi.org/10.1063/5.0330393
 pdflink:

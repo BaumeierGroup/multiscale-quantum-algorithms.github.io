@@ -11,6 +11,7 @@ pages: "5307"
 authors: "Nancy C. Forero, Björn Baumeier, Kurt Kremer"
 image: /assets/images/papers/forero-backbone-chemical-composition.png
 svgimage: /assets/images/papers/forero-backbone-chemical-composition.svg
+thumb: /assets/images/papers/thumbs/backbone-chemical-composition.jpg
 redirect_from:
 fulltext: https://pubs.acs.org/doi/10.1021/acs.macromol.9b00819
 pdflink: /assets/pdfs/forero-backbone-chemical-composition.pdf

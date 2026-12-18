@@ -9,8 +9,9 @@ volume: 12
 issue: 3
 pages: "1108"
 authors: "Ole Stenzel, Christian Hirsch, Tim Brereton, Björn Baumeier, Denis Andrienko, Dirk Kroese, and Volker Schmidt"
-image: /assets/images/papers/general-framework.png
-svgimage: /assets/images/papers/general-framework.svg
+image: /assets/images/papers/general-framework.jpg
+svgimage:
+thumb: /assets/images/papers/thumbs/general-framework.jpg
 redirect_from:
 fulltext: https://epubs.siam.org/doi/10.1137/130942504
 pdflink:

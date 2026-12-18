@@ -11,6 +11,7 @@ pages: "e1734"
 authors: "Gianluca Tirimbo, Vivek Sundaram, Björn Baumeier"
 image: /assets/images/papers/embeddedGF.png
 svgimage: /assets/images/papers/embeddedGF.svg
+thumb: /assets/images/papers/thumbs/embedded-GF.jpg
 redirect_from:
 fulltext: https://wires.onlinelibrary.wiley.com/doi/10.1002/wcms.1734
 pdflink: /assets/pdfs/embeddedGF-2024.pdf

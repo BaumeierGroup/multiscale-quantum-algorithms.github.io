@@ -1,0 +1,12 @@
+{%- comment -%}
+Paper thumbnail: the small `thumb:` image if there is one, otherwise a text tile
+(journal + year) in the colour of the paper's first topic tag (see _data/topics.yml).
+{%- endcomment -%}
+{%- assign p = include.paper -%}
+{%- if p.thumb and p.thumb != "" -%}
+<img class="pt-img" src="{{ p.thumb }}" alt="" loading="lazy">
+{%- else -%}
+{%- assign col = "#7a8590" -%}{%- assign t0 = p.tags | first -%}
+{%- for t in site.data.topics -%}{%- if t.name == t0 and t.color -%}{%- assign col = t.color -%}{%- endif -%}{%- endfor -%}
+<div class="pt-tile" style="--c: {{ col }}"><span class="pt-j">{{ p.journal_short | default: p.journal }}</span><span class="pt-y">{{ p.year }}</span></div>
+{%- endif -%}

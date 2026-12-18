@@ -11,6 +11,7 @@ pages: "103176"
 authors: "Qing Zhou, Shiwei Ren, Björn Baumeier, Zhengran Yi, Yunqi Liu, Yan Zhao"
 image: /assets/images/papers/zhou-delocalization-2025.png
 svgimage: /assets/images/papers/zhou-delocalization-2025.svg
+thumb: /assets/images/papers/thumbs/DPP-terpolymers.jpg
 redirect_from:
 fulltext: https://www.cell.com/cell-reports-physical-science/fulltext/S2666-3864(26)00082-2
 pdflink: /assets/pdfs/zhou-DPP-terpolymers.pdf

@@ -9,8 +9,9 @@ volume: 541
 issue: 2
 pages: "128688"
 authors: "Björn Baumeier, Onur Caylak, Carlo Mercuri, Mark Peletier, Georg Prokert, Wouter Scharpach"
-image: /assets/images/papers/scharpach-local-2024.png
-svgimage: /assets/images/papers/scharpach-local-2024.svg
+image:
+svgimage:
+thumb:
 redirect_from:
 fulltext: https://www.sciencedirect.com/science/article/pii/S0022247X24006103
 pdflink: /assets/pdfs/scharpach-local-2024.pdf

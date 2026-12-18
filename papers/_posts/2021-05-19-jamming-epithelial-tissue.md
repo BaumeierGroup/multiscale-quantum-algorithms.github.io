@@ -9,8 +9,9 @@ volume: 3
 issue: 2
 pages: "023129"
 authors: "Pranav Madhikar, Jan Åström, Björn Baumeier, Mikko Karttunen"
-image:
+image: /assets/images/papers/jamming-epithelial-tissue.jpg
 svgimage:
+thumb: /assets/images/papers/thumbs/jamming-epithelial-tissue.jpg
 redirect_from:
 fulltext: https://doi.org/10.1103/PhysRevResearch.3.023129
 pdflink:
