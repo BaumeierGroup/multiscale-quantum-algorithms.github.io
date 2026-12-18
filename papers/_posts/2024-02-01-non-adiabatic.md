@@ -2,13 +2,13 @@
 layout: paper
 title: "Electronic couplings and conversion dynamics between localized and charge transfer excitations from Many-Body Green's Functions Theory"
 year: "2024"
-shortref: "Tirimbo and Baumeier, JCTC (2024)"
+shortref: "Tirimbò and Baumeier, JCTC 20, 4605 (2024)"
 nickname: "non-adiabatic"
 journal: "Journal of Chemical Theory and Computation"
-volume:
-issue:
-pages:
-authors: "Gianluca Tirimbo, Bjoern Baumeier"
+volume: 20
+issue: 11
+pages: 4605
+authors: "Gianluca Tirimbo, Björn Baumeier"
 image: /assets/images/papers/non-adiabatic.png
 svgimage: /assets/images/papers/non-adiabatic.svg
 redirect_from:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [gwbse, excitons, QMMM]
+tags: ["GW-BSE & excited states", "Embedding (QM/MM)"]
 ---
 {% include JB/setup %}
 

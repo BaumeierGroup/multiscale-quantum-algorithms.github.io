@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [light transmission, metal surfaces]
+tags: ["Plasmonics & optics"]
 ---
 {% include JB/setup %}
 

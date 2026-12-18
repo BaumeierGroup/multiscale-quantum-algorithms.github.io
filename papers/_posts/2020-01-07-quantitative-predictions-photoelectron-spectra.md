@@ -8,7 +8,7 @@ journal: "Phys. Rev. B"
 volume: 101
 issue: 3
 pages: 035402
-authors: "Gianluca Tirimbo, Xander de Vries, Christ H. L. Weijtens, Peter A. Bobbert, Tobias Neumann, Reinder Coehoorn, Bjoern Baumeier"
+authors: "Gianluca Tirimbo, Xander de Vries, Christ H. L. Weijtens, Peter A. Bobbert, Tobias Neumann, Reinder Coehoorn, Björn Baumeier"
 image: /assets/images/papers/quantitative-predictions-photoelectron-spectra.png
 svgimage: /assets/images/papers/quantitative-predictions-photoelectron-spectra.svg
 redirect_from:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [electronic excitations, GW-BSE, excited states, quasiparticle energies]
+tags: ["GW-BSE & excited states", "Embedding (QM/MM)"]
 ---
 {% include JB/setup %}
 

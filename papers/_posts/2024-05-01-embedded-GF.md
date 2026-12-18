@@ -2,13 +2,13 @@
 layout: paper
 title: "Embedded Many-Body Green's Function Methods for Complex Molecular Systems"
 year: "2024"
-shortref: "Tirimbo, Sundaram, Baumeier, WIRES Comp. Mol. Sci. (2024)"
+shortref: "Tirimbò, Sundaram, Baumeier, WIREs Comput. Mol. Sci. 14, e1734 (2024)"
 nickname: "embeddedGF"
 journal: "Wiley Interdisciplinary Reviews: Computational Molecular Science"
 volume: 14
 issue:
 pages:  e1734
-authors: "Gianluca Tirimbo, Vivek Sundaram, Bjoern Baumeier"
+authors: "Gianluca Tirimbo, Vivek Sundaram, Björn Baumeier"
 image: /assets/images/papers/embeddedGF.png
 svgimage: /assets/images/papers/embeddedGF.svg
 redirect_from:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [gwbse, excitons, QMMM]
+tags: ["GW-BSE & excited states", "Embedding (QM/MM)"]
 ---
 {% include JB/setup %}
 

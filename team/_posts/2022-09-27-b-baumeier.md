@@ -1,6 +1,7 @@
 ---
 layout: member
 title: "Björn Baumeier"
+author_names: ["B. Baumeier", "Bjoern Baumeier"]
 position: Associate Professor
 nickname: Björn
 handle: baumeier

@@ -2,7 +2,7 @@
 layout: paper
 title: "Mechanism study of the conductivity characteristics of cellulose electrical insulation influenced by moisture"
 year: "2022"
-shortref: "Zhao <i>et al.</i>, J. Appl. Phy. 132, 215104 (2022)"
+shortref: "Zhao et al., J. Appl. Phys. 132, 215104 (2022)"
 nickname: "mechanism-study"
 journal: "J. Appl. Phys."
 volume: 132
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [polymers, charge transport]
+tags: ["Charge transport"]
 ---
 {% include JB/setup %}
 

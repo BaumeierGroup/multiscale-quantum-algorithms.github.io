@@ -104,25 +104,22 @@
 			{{ content }}
 		</div>
 		
-		{% assign lastname = member.title | split: ' ' | last %}
+		{% assign pubnames = member.title | split: '|' %}
+		{% if member.author_names %}{% assign pubnames = pubnames | concat: member.author_names %}{% endif %}
+		{% assign mypapers = '' | split: '' %}
 		{% for paper in site.categories.papers %}
-			{% if paper.authors contains lastname %}
-				{% assign papersq = true %}
-			{% endif %}
+			{% assign hit = false %}
+			{% for n in pubnames %}{% if paper.authors contains n %}{% assign hit = true %}{% endif %}{% endfor %}
+			{% if hit %}{% assign mypapers = mypapers | push: paper %}{% endif %}
 		{% endfor %}
+		{% if mypapers.size > 0 %}{% assign papersq = true %}{% endif %}
 
 		{% if papersq == true %}
 			<div class="bigspacer"></div>
 			<div class="head">Publications</div>
 			<div class="spacer"></div>
-			{% for paper in site.categories.papers %}
-				{% if paper.authors contains lastname %}
-					{% if paper.embargo %}
-					<p>{{ paper.title }}
-					{% else %}
-					<p><a href="{{ paper.url }}" class="off">{{ paper.title }}</a>
-					{% endif %}
-				{% endif %}
+			{% for paper in mypapers %}
+					<p><a href="{{ paper.url }}" class="off">{{ paper.title }}</a> <span class="note">({{ paper.year }})</span></p>
 			{% endfor %}
 		{% endif %}		
 		

@@ -8,7 +8,7 @@ journal: "J. Chem. Theory Comput."
 volume: 17
 issue: 2
 pages: 879
-authors: "Onur Caylak, Bjoern Baumeier"
+authors: "Onur Caylak, Björn Baumeier"
 image: /assets/images/papers/excited-state-geometry-optimization.png
 svgimage: /assets/images/papers/excited-state-geometry-optimization.svg
 redirect_from:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [excited state, GW-BSE, geometry optimization]
+tags: ["GW-BSE & excited states"]
 ---
 {% include JB/setup %}
 

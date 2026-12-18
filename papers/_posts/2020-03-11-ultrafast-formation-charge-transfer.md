@@ -8,7 +8,7 @@ journal: "J. Phys. Chem. B"
 volume: 124
 issue: 13
 pages: 2643
-authors: "Swapnil Baral, Matthew Phillips, Han Yan, Joseph Avenso, Lars Gundlach, Bjoern Baumeier, Edward Lyman"
+authors: "Swapnil Baral, Matthew Phillips, Han Yan, Joseph Avenso, Lars Gundlach, Björn Baumeier, Edward Lyman"
 image: /assets/images/papers/ultrafast-formation-charge-transfer.png
 svgimage: /assets/images/papers/ultrafast-formation-charge-transfer.svg
 redirect_from:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [electronic excitations, GW-BSE, excited states, quasiparticle energies]
+tags: ["GW-BSE & excited states"]
 ---
 {% include JB/setup %}
 

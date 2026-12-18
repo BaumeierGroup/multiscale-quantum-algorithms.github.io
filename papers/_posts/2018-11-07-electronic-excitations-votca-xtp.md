@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [GW-BSE, QMMM]
+tags: ["GW-BSE & excited states", "Embedding (QM/MM)", "Software"]
 ---
 {% include JB/setup %}
 

@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [surface plasmon polaritons, cloaking, scattering]
+tags: ["Plasmonics & optics"]
 ---
 {% include JB/setup %}
 

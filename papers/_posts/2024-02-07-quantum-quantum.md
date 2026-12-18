@@ -2,13 +2,13 @@
 layout: paper
 title: "Quantum-quantum and quantum-quantum-classical schemes with projection-based-embedded GW-Bethe--Salpeter Equation"
 year: "2024"
-shortref: "Sundaram and Baumeier, JCTC (2024)"
+shortref: "Sundaram and Baumeier, JCTC 20, 5451 (2024)"
 nickname: "quantum-quantum"
 journal: "Journal of Chemical Theory and Computation"
 volume: 20
 issue:
 pages:  5451
-authors: "Vivek Sundaram, Bjoern Baumeier"
+authors: "Vivek Sundaram, Björn Baumeier"
 image: /assets/images/papers/quantum-quantum.png
 svgimage: /assets/images/papers/quantum-quantum.svg
 redirect_from:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [gwbse, excitons, QMMM]
+tags: ["GW-BSE & excited states", "Embedding (QM/MM)"]
 ---
 {% include JB/setup %}
 

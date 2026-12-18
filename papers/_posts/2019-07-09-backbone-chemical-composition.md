@@ -8,7 +8,7 @@ journal: "Macromolecules"
 volume: 52
 issue: 14
 pages: 5307
-authors: "Nancy C. Forero, Bjoern Baumeier, Kurt Kremer"
+authors: "Nancy C. Forero, Björn Baumeier, Kurt Kremer"
 image: /assets/images/papers/forero-backbone-chemical-composition.png
 svgimage: /assets/images/papers/forero-backbone-chemical-composition.svg
 redirect_from:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [polymers, persistence length]
+tags: ["Polymers & soft matter"]
 ---
 {% include JB/setup %}
 

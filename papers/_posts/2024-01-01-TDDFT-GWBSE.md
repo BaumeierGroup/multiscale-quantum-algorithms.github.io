@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [electronic excitations, theory, charge transport]
+tags: ["GW-BSE & excited states", "Electronic-structure theory"]
 ---
 {% include JB/setup %}
 

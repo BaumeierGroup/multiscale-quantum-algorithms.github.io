@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [multiscale models, GW-BSE, excited states, charge transport]
+tags: ["Charge transport", "GW-BSE & excited states"]
 ---
 {% include JB/setup %}
 

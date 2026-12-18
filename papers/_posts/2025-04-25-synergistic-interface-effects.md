@@ -1,8 +1,8 @@
 ---
 layout: paper
 title: "Synergistic Interface Effects in Composite Dielectrics: Insights into Charge Trapping Regulation through Multiscale Modeling"
-year: "2024"
-shortref: "Zhao et al., JCPB (2025)"
+year: "2025"
+shortref: "Zhao et al., J. Phys. Chem. B 129, 4216 (2025)"
 nickname: "synergistic-interface-effects"
 journal: "Journal of Physical Chemistry B"
 volume: 129
@@ -18,7 +18,7 @@ github:
 pmid:
 pmcid:
 f1000:
-doi:
+doi: "10.1021/acs.jpcb.4c08661"
 dryad_doi:
 figshare_doi:
 altmetric_id:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [dft, dielectic materials, QMMM, charge transport]
+tags: ["Charge transport", "Embedding (QM/MM)"]
 ---
 {% include JB/setup %}
 

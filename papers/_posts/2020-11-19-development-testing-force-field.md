@@ -8,7 +8,7 @@ journal: "J. Phys. Chem. B"
 volume: 124
 issue: 48
 pages: 11030
-authors: "Vivek Sundaram, Alexey V. Lyulin, Bjoern Baumeier"
+authors: "Vivek Sundaram, Alexey V. Lyulin, Björn Baumeier"
 image: /assets/images/papers/development-testing.png
 svgimage: /assets/images/papers/development-testing.svg
 redirect_from:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [molecular dynamics, force field, polymers]
+tags: ["Polymers & soft matter"]
 ---
 {% include JB/setup %}
 

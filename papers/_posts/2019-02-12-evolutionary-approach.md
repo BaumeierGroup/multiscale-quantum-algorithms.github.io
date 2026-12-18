@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [polymers, persistence length]
+tags: ["Machine learning", "Polymers & soft matter"]
 ---
 {% include JB/setup %}
 

@@ -30,7 +30,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [silicon carbide, DFT, self-interaction corrections]
+tags: ["Electronic-structure theory"]
 ---
 {% include JB/setup %}
 

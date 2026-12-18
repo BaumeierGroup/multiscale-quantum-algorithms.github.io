@@ -2,13 +2,13 @@
 layout: paper
 title: "Glassy dynamics from generalized mode-coupling theory: existence and uniqueness of solutions for hierarchically coupled integro-differential equations"
 year: "2020"
-shortref: "Biezemans et al., J. Stat. Mech., 103301 (2020)"
+shortref: "Biezemans et al., J. Stat. Mech. 2020, 103301 (2020)"
 nickname: "glassy-dynamics"
 journal: "J. Stat. Mech."
-volume:
-issue:
+volume: 2020
+issue: 10
 pages: 103301
-authors: "Rutger A. Biezemans, Simone Ciarella, Onur Caylak, Bjoern Baumeier, Liesbeth M. C. Janssen"
+authors: "Rutger A. Biezemans, Simone Ciarella, Onur Caylak, Björn Baumeier, Liesbeth M. C. Janssen"
 image: /assets/images/papers/glassy-dynamics.png
 svgimage: /assets/images/papers/glassy-dynamics.svg
 redirect_from:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [glassy dynamics, mode-coupling theory]
+tags: ["Mathematics & stochastics"]
 ---
 {% include JB/setup %}
 

@@ -1,0 +1,3 @@
+{%- comment -%} Citation line built from the paper's own fields: Journal Volume, pages (year) {%- endcomment -%}
+{%- assign p = include.paper -%}
+<em>{{ p.journal }}</em>{% if p.volume %} <strong>{{ p.volume }}</strong>{% endif %}{% if p.pages %}, {{ p.pages }}{% endif %} ({{ p.year }})

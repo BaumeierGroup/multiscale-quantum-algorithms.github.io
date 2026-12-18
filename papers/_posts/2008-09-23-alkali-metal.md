@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [alkali-metal fluorides, alkali-metal oxides, alkali-metal nitrides, DFT, self-interaction corrections]
+tags: ["Electronic-structure theory"]
 ---
 {% include JB/setup %}
 

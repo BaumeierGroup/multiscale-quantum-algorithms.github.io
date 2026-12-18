@@ -1,14 +1,14 @@
 ---
 layout: paper
 title: "Local existence and uniqueness of solutions to the time-dependent Kohn–Sham equations coupled with classical nuclear dynamics"
-year: "2024"
-shortref: "Baumeier et al., JMAA (2024)"
+year: "2025"
+shortref: "Baumeier et al., J. Math. Anal. Appl. 541, 128688 (2025)"
 nickname: "votca"
 journal: "Journal of Mathematical Analysis and Applications"
-volume:
-issue:
-pages:
-authors: "Bjoern Baumeier, Onur Caylak, Carlo Mercuri, Mark Peletier, Georg Prokert, Wouter Scharpach"
+volume: 541
+issue: 2
+pages: 128688
+authors: "Björn Baumeier, Onur Caylak, Carlo Mercuri, Mark Peletier, Georg Prokert, Wouter Scharpach"
 image: /assets/images/papers/scharpach-local-2024.png
 svgimage: /assets/images/papers/scharpach-local-2024.svg
 redirect_from:
@@ -18,7 +18,7 @@ github:
 pmid:
 pmcid:
 f1000:
-doi:
+doi: "10.1016/j.jmaa.2024.128688"
 dryad_doi:
 figshare_doi:
 altmetric_id:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [density functional theory]
+tags: ["Mathematics & stochastics", "Electronic-structure theory"]
 ---
 {% include JB/setup %}
 

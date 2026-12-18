@@ -8,7 +8,7 @@ journal: "J. Chem. Theory Comput."
 volume: 17
 issue: 8
 pages: 4891
-authors: "Onur Caylak, Bjoern Baumeier"
+authors: "Onur Caylak, Björn Baumeier"
 image: /assets/images/papers/machine-learning-quasiparticle.png
 svgimage: /assets/images/papers/machine-learning-quasiparticle.svg
 redirect_from:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [stress granules, biomolecular condensation, condensates, RNA]
+tags: ["Machine learning", "GW-BSE & excited states"]
 ---
 {% include JB/setup %}
 

@@ -2,7 +2,7 @@
 layout: paper
 title: "Electron affinity and binding energy of excitons in disordered organic semiconductors. III. Multimethod study for films of the blue fluorescent emitter MADN"
 year: "2025"
-shortref: "de Jong et al. Phys. Rev. B (2025)"
+shortref: "de Jong et al., Phys. Rev. B 112, 224204 (2025)"
 nickname: "electron-affinity-III"
 journal: Phys. Rev. B
 volume: 112
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [multiscale models, charge transport]
+tags: ["Charge transport", "GW-BSE & excited states"]
 ---
 {% include JB/setup %}
 

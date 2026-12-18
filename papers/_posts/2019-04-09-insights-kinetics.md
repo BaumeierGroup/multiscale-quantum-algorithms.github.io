@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [kinetic processes, polymers]
+tags: ["Polymers & soft matter"]
 ---
 {% include JB/setup %}
 

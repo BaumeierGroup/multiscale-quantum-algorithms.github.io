@@ -8,7 +8,7 @@ journal: "Multiscale Modeling & Simulation"
 volume: 12
 issue: 3
 pages: 1108
-authors: "Ole Stenzel, Christian Hirsch, Tim Brereton, Bjoern Baumeier, Denis Andrienko, Dirk Kroese, and Volker Schmidt"
+authors: "Ole Stenzel, Christian Hirsch, Tim Brereton, Björn Baumeier, Denis Andrienko, Dirk Kroese, and Volker Schmidt"
 image: /assets/images/papers/general-framework.png
 svgimage: /assets/images/papers/general-framework.svg
 redirect_from:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [multiscale models, charge transport]
+tags: ["Charge transport", "Mathematics & stochastics"]
 ---
 {% include JB/setup %}
 

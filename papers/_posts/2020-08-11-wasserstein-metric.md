@@ -8,7 +8,7 @@ journal: "Mach. Learn.: Sci. Technol."
 volume: 1
 issue: 3
 pages: 03LT01
-authors: "Onur Caylak, Bjoern Baumeier, O. Anatole von Lilienfeld"
+authors: "Onur Caylak, Björn Baumeier, O. Anatole von Lilienfeld"
 image: /assets/images/papers/wasserstein-metric.png
 svgimage: /assets/images/papers/wasserstein-metric.svg
 redirect_from:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [machine learning, quantum machine learning, molecular represenations, Wasserstein]
+tags: ["Machine learning"]
 ---
 {% include JB/setup %}
 

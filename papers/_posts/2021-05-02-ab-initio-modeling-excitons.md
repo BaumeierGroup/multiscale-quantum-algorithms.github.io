@@ -8,7 +8,7 @@ journal: "Adv. Phys. X"
 volume: 6
 issue: 1
 pages: 1912638
-authors: "Gianluca Tirimbo, Bjoern Baumeier"
+authors: "Gianluca Tirimbo, Björn Baumeier"
 image: /assets/images/papers/ab-initio-excitons.png
 svgimage: /assets/images/papers/ab-initio-excitons.svg
 redirect_from:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [excitons, GW-BSE, TDDFT, review]
+tags: ["GW-BSE & excited states"]
 ---
 {% include JB/setup %}
 

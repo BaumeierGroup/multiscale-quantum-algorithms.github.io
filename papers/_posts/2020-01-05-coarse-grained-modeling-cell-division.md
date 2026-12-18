@@ -2,13 +2,13 @@
 layout: paper
 title: "Coarse-grained modeling of cell division in 3D: influence of density, medium viscosity, and inter-membrane friction on cell growth and nearest neighbor distribution"
 year: "2020"
-shortref: "Madhikar et al., PRB 101, 035402 (2020)"
+shortref: "Madhikar et al., Soft Materials 18, 150 (2020)"
 nickname: "coarse-grained-modeling-cell-division"
 journal: "Soft Materials"
 volume: 18
 issue: 2
 pages: 150
-authors: "Pranav Madhikar, Jan Astrom, Jan Westerholm, Bjoern Baumeier, Mikko Karttunen"
+authors: "Pranav Madhikar, Jan Astrom, Jan Westerholm, Björn Baumeier, Mikko Karttunen"
 image: /assets/images/papers/coarse-grained-modeling-cell-division.png
 svgimage: /assets/images/papers/coarse-grained-modeling-cell-division.svg
 redirect_from:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [cell division, coarse graining]
+tags: ["Polymers & soft matter"]
 ---
 {% include JB/setup %}
 

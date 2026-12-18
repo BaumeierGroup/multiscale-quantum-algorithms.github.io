@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [GW-BSE, singlet, triplet, coupling element]
+tags: ["GW-BSE & excited states"]
 ---
 {% include JB/setup %}
 

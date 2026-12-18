@@ -74,3 +74,16 @@ JB:
       width: 90
     linkedin:
       counter: right
+
+# Controlled list of publication topics, in the order the chips appear on /papers/.
+# Every paper's `tags:` should use only these names (1–3 per paper).
+paper_topics:
+  - "GW-BSE & excited states"
+  - "Embedding (QM/MM)"
+  - "Charge transport"
+  - "Electronic-structure theory"
+  - "Mathematics & stochastics"
+  - "Machine learning"
+  - "Polymers & soft matter"
+  - "Software"
+  - "Plasmonics & optics"

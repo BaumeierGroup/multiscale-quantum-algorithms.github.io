@@ -2,13 +2,13 @@
 layout: paper
 title: "Electron affinity and binding energy of excitons in disordered organic semiconductors. II. First principles simulations and inverse photoemission studies for MADN"
 year: "2025"
-shortref: "Tirimbo et al. Phys. Rev. B (2025)"
+shortref: "Tirimbò et al., Phys. Rev. B 112, 224203 (2025)"
 nickname: "electron-affinity-II"
 journal: Phys. Rev. B
 volume: 112
 issue:
 pages:  224203
-authors: "Gianluca Tirimbo, O. Nagaoka, S. Fukushima, Clint van Hoesel, Hiroyuki Yoshida, Reinder Coehoorn, and Bjoern Baumeier"
+authors: "Gianluca Tirimbo, O. Nagaoka, S. Fukushima, Clint van Hoesel, Hiroyuki Yoshida, Reinder Coehoorn, and Björn Baumeier"
 image: /assets/images/papers/tirimbo-electron-affinity-2025.png
 svgimage: /assets/images/papers/tirimbo-electron-affinity-2025.svg
 redirect_from:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [multiscale models, charge transport]
+tags: ["Charge transport", "GW-BSE & excited states", "Embedding (QM/MM)"]
 ---
 {% include JB/setup %}
 

@@ -8,7 +8,7 @@ journal: "New J. Phys."
 volume: 22
 issue:
 pages: 033033
-authors: "Jens Wehner, Bjoern Baumeier"
+authors: "Jens Wehner, Björn Baumeier"
 image: /assets/images/papers/multiscale-singlet-triplet-dynamics.png
 svgimage: /assets/images/papers/multiscale-singlet-triplet-dynamics.svg
 redirect_from:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [electronic excitations, GW-BSE, excited states, quasiparticle energies]
+tags: ["GW-BSE & excited states"]
 ---
 {% include JB/setup %}
 

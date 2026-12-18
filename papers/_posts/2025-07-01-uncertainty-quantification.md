@@ -1,14 +1,14 @@
 ---
 layout: paper
-title: "Uncertainty Quantification in Multiscale Models of Charge Transport in Organic Semiconductors: Influence of the Exhange-Correlation Functional"
+title: "Uncertainty Quantification in Multiscale Models of Charge Transport in Organic Semiconductors: Influence of the Exchange-Correlation Functional"
 year: "2025"
-shortref: "Chen, van der Hoorn, Baumeier, Phys. Rev. B (2025)"
+shortref: "Chen, van der Hoorn, Baumeier, Phys. Rev. B 112, 024202 (2025)"
 nickname: "trap-identification"
 journal: "Phys. Rev. B"
 volume: 112
 issue:
 pages:  024202
-authors: "Zhongquan Chen, Pim van der Hoorn, Bjoern Baumeier"
+authors: "Zhongquan Chen, Pim van der Hoorn, Björn Baumeier"
 image: /assets/images/papers/uncertainty-quantification.png
 svgimage: /assets/images/papers/uncertainty-quantification.svg
 redirect_from:
@@ -18,7 +18,7 @@ github:
 pmid:
 pmcid:
 f1000:
-doi:
+doi: "10.1103/2zz2-jchv"
 dryad_doi:
 figshare_doi:
 altmetric_id:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [multiscale models, charge transport]
+tags: ["Charge transport", "Mathematics & stochastics"]
 ---
 {% include JB/setup %}
 

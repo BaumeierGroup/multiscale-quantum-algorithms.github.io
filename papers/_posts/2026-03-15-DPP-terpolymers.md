@@ -2,13 +2,13 @@
 layout: paper
 title: "DPP-based terpolymers for enhanced electrical stretchability via backbone engineering toward delocalized frontier molecular orbital"
 year: "2026"
-shortref: "Zhou et al.(2026)"
+shortref: "Zhou et al., Cell Rep. Phys. Sci. 7, 103176 (2026)"
 nickname: "delocalization"
 journal: Cell Reports Physical Science
-volume:
-issue:
+volume: 7
+issue: 3
 pages:  103176
-authors: "Qing Zhou, Shiwei Ren, Bjoern Baumeier, Zhengran Yi, Yan Zhao, Yunqi Liu"
+authors: "Qing Zhou, Shiwei Ren, Björn Baumeier, Zhengran Yi, Yunqi Liu, Yan Zhao"
 image: /assets/images/papers/zhou-delocalization-2025.png
 svgimage: /assets/images/papers/zhou-delocalization-2025.svg
 redirect_from:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [multiscale models, charge transport]
+tags: ["Polymers & soft matter"]
 ---
 {% include JB/setup %}
 

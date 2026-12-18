@@ -1,0 +1,8 @@
+{%- comment -%} Author list with group members in bold. Names come from team post titles plus their optional author_names. {%- endcomment -%}
+{%- assign a = include.paper.authors -%}
+{%- for m in site.categories.team -%}
+  {%- assign names = m.title | split: '|' -%}
+  {%- if m.author_names -%}{%- assign names = names | concat: m.author_names -%}{%- endif -%}
+  {%- for n in names -%}{%- assign bold = '<strong>' | append: n | append: '</strong>' -%}{%- assign a = a | replace: n, bold -%}{%- endfor -%}
+{%- endfor -%}
+{{ a }}

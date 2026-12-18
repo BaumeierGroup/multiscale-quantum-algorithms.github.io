@@ -2,13 +2,13 @@
 layout: paper
 title: "A Kernel based Machine Learning Approach to Computing Quasiparticle Energies within Many-Body Green’s Functions Theory"
 year: "2020"
-shortref: "Tirimbo, Caylak, Baumeier, NNeurIPS Workshop ML4MOL (2020)"
+shortref: "Tirimbo, Caylak, Baumeier, NeurIPS Workshop ML4MOL (2020)"
 nickname: "kernel-based-machine-learning"
 journal: "NeurIPS Workshop Machine Learning for Molecules"
 volume:
 issue:
 pages:
-authors: "Gianluca Tirimbo, Onur Caylak, Bjoern Baumeier"
+authors: "Gianluca Tirimbo, Onur Caylak, Björn Baumeier"
 image: /assets/images/papers/kernel-based-machine-learning.png
 svgimage: /assets/images/papers/kernel-based-machine-learning.svg
 redirect_from:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [machine learning, quantum machine learning, GW-BSE, quasiparticles, Green Functions]
+tags: ["Machine learning", "GW-BSE & excited states"]
 ---
 {% include JB/setup %}
 

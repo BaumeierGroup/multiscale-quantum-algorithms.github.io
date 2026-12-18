@@ -2,13 +2,13 @@
 layout: paper
 title: "Effect of Solvent Removal Rate and Annealing on the Interface Properties in a Blend of a Diketopyrrolopyrrole-Based Polymer with Fullerene"
 year: "2022"
-shortref: "Sundaram <i>et al.</i>, JPC B (2022)"
+shortref: "Sundaram et al., J. Phys. Chem. B 126, 7445 (2022)"
 nickname: "solvent-evaporation"
 journal: "J. Phys. Chem. B"
 volume: 126
 issue: 38
 pages: 7445
-authors: "Vivek Sundaram, Alexey V. Lyulin, Bjoern Baumeier"
+authors: "Vivek Sundaram, Alexey V. Lyulin, Björn Baumeier"
 image: /assets/images/papers/solvent-evaporation-thumbnail.png
 svgimage: /assets/images/papers/solvent-evaporation-thumbnail.svg
 redirect_from:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [polymers, fullerenes, molecular dynamics]
+tags: ["Polymers & soft matter"]
 ---
 {% include JB/setup %}
 

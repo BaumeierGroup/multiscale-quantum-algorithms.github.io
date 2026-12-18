@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [multiscale models, charge transport]
+tags: ["Charge transport", "Mathematics & stochastics"]
 ---
 {% include JB/setup %}
 

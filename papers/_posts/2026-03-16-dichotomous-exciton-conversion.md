@@ -2,17 +2,17 @@
 layout: paper
 title: "Dichotomous Initial Exciton Conversion at a DPP2Py2T-PCBM interface: Insights from embedded GW-Bethe-Salpeter Equation calculations"
 year: "2026"
-shortref: "Sundaram and Baumeier (2026)"
+shortref: "Sundaram and Baumeier, J. Phys. Chem. B 130, 3560 (2026)"
 nickname: "dichotomous-exciton-conversion"
 journal: J. Phys. Chem. B
-volume:
-issue:
-pages:
-authors: "Vivek Sundaram and Bjoern Baumeier"
+volume: 130
+issue: 12
+pages: 3560
+authors: "Vivek Sundaram and Björn Baumeier"
 image: /assets/images/papers/dichotomous-exciton-conversion-2025.png
 svgimage: /assets/images/papers/dichotomous-exciton-conversion-2025.svg
 redirect_from:
-fulltext: https://chemrxiv.org/engage/chemrxiv/article-details/68bff5049008f1a4675dfb96
+fulltext: https://pubs.acs.org/jpcbfk/article/130/12/3560/5073763/Dichotomous-Initial-Exciton-Conversion-at-a
 pdflink: /assets/pdfs/sundaram-dichotomous-2026.pdf
 github:
 pmid:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [multiscale models, exciton conversion, embedded GW-BSE]
+tags: ["GW-BSE & excited states", "Embedding (QM/MM)"]
 ---
 {% include JB/setup %}
 

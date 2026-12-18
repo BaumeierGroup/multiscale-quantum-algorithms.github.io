@@ -8,7 +8,7 @@ journal: "J. Chem. Phys."
 volume: 152
 issue: 11
 pages: 114103
-authors: "Gianluca Tirimbo, Vivek Sundaram, Onur Caylak, Wouter Scharpach, Javier Sijen, Christoph Junghans, Joshua Brown, Felipe Zapata Ruiz, Nicolas Renaud, Jens Wehner, Bjoern Baumeier"
+authors: "Gianluca Tirimbo, Vivek Sundaram, Onur Caylak, Wouter Scharpach, Javier Sijen, Christoph Junghans, Joshua Brown, Felipe Zapata Ruiz, Nicolas Renaud, Jens Wehner, Björn Baumeier"
 image: /assets/images/papers/excited-state-votca.png
 svgimage: /assets/images/papers/excited-state-votca.svg
 redirect_from:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [electronic excitations, GW-BSE, excited states, quasiparticle energies]
+tags: ["GW-BSE & excited states", "Software"]
 ---
 {% include JB/setup %}
 

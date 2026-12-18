@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [GW-BSE, polymers]
+tags: ["GW-BSE & excited states", "Polymers & soft matter"]
 ---
 {% include JB/setup %}
 

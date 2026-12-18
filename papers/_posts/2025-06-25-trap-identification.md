@@ -2,13 +2,13 @@
 layout: paper
 title: "Automatic identification of traps in molecular charge transport networks of organic semiconductors"
 year: "2025"
-shortref: "Chen, van der Hoorn, Baumeier, Phys. Rev. B (2025)"
+shortref: "Chen, van der Hoorn, Baumeier, Phys. Rev. B 111, 224209 (2025)"
 nickname: "trap-identification"
 journal: "Phys. Rev. B"
 volume: 111
 issue:
 pages:  224209
-authors: "Zhongquan Chen, Pim van der Hoorn, Bjoern Baumeier"
+authors: "Zhongquan Chen, Pim van der Hoorn, Björn Baumeier"
 image: /assets/images/papers/trap-identification.png
 svgimage: /assets/images/papers/trap-identification.svg
 redirect_from:
@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [multiscale models, charge transport]
+tags: ["Charge transport", "Mathematics & stochastics"]
 ---
 {% include JB/setup %}
 

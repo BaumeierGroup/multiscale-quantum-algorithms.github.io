@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [bulk, surface, electronic structure, DFT, self-interaction corrections]
+tags: ["Electronic-structure theory"]
 ---
 {% include JB/setup %}
 

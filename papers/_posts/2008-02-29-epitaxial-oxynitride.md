@@ -29,7 +29,7 @@ preprint: false
 embargo: false
 peerreview: true
 review: true
-tags: [silicon carbide, surfaces, oxynitrides, DFT, self-interaction corrections]
+tags: ["Electronic-structure theory"]
 ---
 {% include JB/setup %}
 
