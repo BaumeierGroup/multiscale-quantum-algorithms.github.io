@@ -45,7 +45,7 @@ navorder: 2
   {% for m in alumni %}{% include team/card.html member=m %}{% endfor %}
 </div>
 
-<h3 class="team-section">Former master students</h3>
+<h3 class="team-section" id="former-students">Former master students</h3>
 <ul class="team-students">
   {% for s in site.data.students.master %}
   <li><strong>{{ s.name }}</strong>, <em>{{ s.title }}</em> <span class="yr">({{ s.year }})</span>{% if s.pdf %} <a class="off" href="{{ s.pdf }}"><i class="fa fa-file-pdf-o"></i> PDF</a>{% endif %}</li>

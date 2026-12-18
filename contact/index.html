@@ -1,0 +1,62 @@
+---
+layout: default
+title: "Contact"
+description: "How to reach the Multiscale Quantum Algorithms group"
+---
+{% include JB/setup %}
+{% assign c = site.data.contact %}
+<style>
+  .ct { max-width: 760px; }
+  .ct h3 { margin-top: 32px; }
+  .ct p, .ct li { line-height: 1.55; }
+  .ct-social a { margin-right: 16px; white-space: nowrap; }
+</style>
+
+<div class="ct">
+<h2>Contact</h2>
+
+<h3>General enquiries</h3>
+<p>For questions about our research, collaborations or visits, write to
+  <a class="js-mail" data-u="{{ c.email | split: '@' | first }}" data-d="{{ c.email | split: '@' | last }}" href="#">{{ c.email | split: '@' | first }} [at] {{ c.email | split: '@' | last }}</a>.
+  Individual email addresses are on the <a href="/team/">team members' pages</a>.</p>
+
+{% if c.visiting != "" or c.postal != "" %}
+<h3>Where to find us</h3>
+<p>
+  {% if c.visiting != "" %}<strong>Visiting address:</strong> {{ c.visiting }}{% if c.map_url != "" %} (<a href="{{ c.map_url }}">map and directions</a>){% endif %}<br>{% endif %}
+  {% if c.postal != "" %}<strong>Postal address:</strong> {{ c.postal }}{% endif %}
+</p>
+{% endif %}
+
+<h3>Students</h3>
+<p>We regularly supervise bachelor and master thesis projects in mathematics, physics and related programmes,
+  on topics across our <a href="/projects/">research lines</a>, from mathematical analysis to simulation and software.
+  See <a href="/team/#former-students">former student theses</a> for examples. If you are interested, send a short email
+  with your programme and interests.</p>
+
+{% if c.positions.size > 0 %}
+<h3>Open positions</h3>
+<ul>
+  {% for p in c.positions %}<li><a href="{{ p.url }}">{{ p.title }}</a>{% if p.deadline %} (apply by {{ p.deadline | date: "%-d %B %Y" }}){% endif %}</li>{% endfor %}
+</ul>
+{% endif %}
+
+<h3>Software</h3>
+<p>Questions or bug reports about VOTCA / VOTCA-XTP are best posted as
+  <a href="https://github.com/votca/votca/issues">GitHub issues</a>, where all developers can see them.</p>
+
+<h3>Elsewhere</h3>
+<p class="ct-social">
+  {% if site.author.bluesky %}<a href="https://bsky.app/profile/{{ site.author.bluesky }}"><i class="fa-brands fa-bluesky"></i> Bluesky</a>{% endif %}
+  {% if site.author.github %}<a href="https://github.com/{{ site.author.github }}"><i class="fa fa-github"></i> GitHub</a>{% endif %}
+  <a href="https://github.com/votca"><i class="fa fa-github"></i> VOTCA</a>
+</p>
+</div>
+
+<script>
+  document.querySelectorAll('.js-mail').forEach(function (a) {
+    var m = a.getAttribute('data-u') + '@' + a.getAttribute('data-d');
+    a.href = 'mailto:' + m; a.textContent = m;
+  });
+</script>
+<div class="bigspacer"></div>
