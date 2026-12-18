@@ -7,7 +7,7 @@ nickname: "exact-factorization"
 journal: "Chem. Phys. Rev."
 volume: 7
 issue: 3
-pages: 031301
+pages: "031301"
 authors: "Peter Schürger, Sara Giarrusso, Federica Agostini"
 image: /assets/images/papers/exact-factorization.png
 svgimage:

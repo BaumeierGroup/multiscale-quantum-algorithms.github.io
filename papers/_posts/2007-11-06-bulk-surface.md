@@ -7,7 +7,7 @@ nickname: "bulk-surface"
 journal: "Physical Review B"
 volume: 76
 issue: 20
-pages: 205404
+pages: "205404"
 authors: "Björn Baumeier, Peter Krüger, and Johannes Pollmann"
 image: /assets/images/papers/bulk-surface.png
 svgimage: /assets/images/papers/bulk-surface.svg

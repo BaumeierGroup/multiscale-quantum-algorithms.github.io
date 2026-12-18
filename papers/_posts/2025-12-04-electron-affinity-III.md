@@ -7,7 +7,7 @@ nickname: "electron-affinity-III"
 journal: Phys. Rev. B
 volume: 112
 issue:
-pages:  224204
+pages: "224204"
 authors: "E.J. de Jong, N.G. de Rooij, W.F.M. van Geel, C. Hauenstein, H. Tomita, G. Tirimbo, M. Berghuis, S. Fukushima, S. Gottardi, B. Baumeier, H. Yoshida, and R. Coehoorn"
 image: /assets/images/papers/deJong-electron-affinity-2025.png
 svgimage: /assets/images/papers/deJong-electron-affinity-2025.svg

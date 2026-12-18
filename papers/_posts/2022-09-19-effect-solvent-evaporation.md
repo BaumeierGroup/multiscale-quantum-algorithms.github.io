@@ -7,7 +7,7 @@ nickname: "solvent-evaporation"
 journal: "J. Phys. Chem. B"
 volume: 126
 issue: 38
-pages: 7445
+pages: "7445"
 authors: "Vivek Sundaram, Alexey V. Lyulin, Björn Baumeier"
 image: /assets/images/papers/solvent-evaporation-thumbnail.png
 svgimage: /assets/images/papers/solvent-evaporation-thumbnail.svg

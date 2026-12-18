@@ -7,7 +7,7 @@ nickname: "machine-learning-quasiparticle"
 journal: "J. Chem. Theory Comput."
 volume: 17
 issue: 8
-pages: 4891
+pages: "4891"
 authors: "Onur Caylak, Björn Baumeier"
 image: /assets/images/papers/machine-learning-quasiparticle.png
 svgimage: /assets/images/papers/machine-learning-quasiparticle.svg

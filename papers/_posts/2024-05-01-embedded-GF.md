@@ -7,7 +7,7 @@ nickname: "embeddedGF"
 journal: "Wiley Interdisciplinary Reviews: Computational Molecular Science"
 volume: 14
 issue:
-pages:  e1734
+pages: "e1734"
 authors: "Gianluca Tirimbo, Vivek Sundaram, Björn Baumeier"
 image: /assets/images/papers/embeddedGF.png
 svgimage: /assets/images/papers/embeddedGF.svg

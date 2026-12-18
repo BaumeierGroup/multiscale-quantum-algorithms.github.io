@@ -7,7 +7,7 @@ nickname: "epitaxial-oxynitride"
 journal: "Physical Review B"
 volume: 77
 issue: 8
-pages: 085329
+pages: "085329"
 authors: "Peter Krüger, Björn Baumeier, and Johannes Pollmann"
 image: /assets/images/papers/epitaxial-oxynitride.png
 svgimage: /assets/images/papers/epitaxial-oxynitride.svg

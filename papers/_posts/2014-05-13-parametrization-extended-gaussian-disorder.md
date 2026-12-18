@@ -7,7 +7,7 @@ nickname: "parametrization-extended-gaussian"
 journal: "J. Chem. Theory Comput."
 volume: 10
 issue: 6
-pages: 2508
+pages: "2508"
 authors: "Pascal Kordt, Ole Stenzel, Björn Baumeier, Volker Schmidt, Denis Andrienko"
 image: /assets/images/papers/parametrization-extended-gaussian-disorder-models.png
 svgimage: /assets/images/papers/parametrization-extended-gaussian-disorder-models.svg

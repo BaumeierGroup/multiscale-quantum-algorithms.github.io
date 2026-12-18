@@ -7,7 +7,7 @@ nickname: "electronic-excitations-votca-xtp"
 journal: "J. Chem. Theory Comput."
 volume: 14
 issue: 12
-pages: 6253
+pages: "6253"
 authors: "Jens Wehner, Lothar Brombacher, Joshua Brown, Christoph Junghans, Onur Çaylak, Yuriy Khalak, Pranav Madhikar, Gianluca Tirimbò, and Björn Baumeier"
 image: /assets/images/papers/wehner-electronic-excitations-votca-xtp.png
 svgimage: /assets/images/papers/wehner-electronic-excitations-votca-xtp.svg

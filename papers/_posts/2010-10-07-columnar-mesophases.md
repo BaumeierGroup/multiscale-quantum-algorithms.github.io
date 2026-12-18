@@ -7,7 +7,7 @@ nickname: "columnar-mesophases"
 journal: "J. Chem. Phys."
 volume: 133
 issue: 13
-pages: 134901
+pages: "134901"
 authors: "Thorsten Vehoff, Björn Baumeier, and Denis Andrienko"
 image: /assets/images/papers/columnar-mesophases.png
 svgimage: /assets/images/papers/columnar-mesophases.svg

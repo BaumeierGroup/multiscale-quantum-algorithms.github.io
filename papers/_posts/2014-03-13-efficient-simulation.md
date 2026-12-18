@@ -7,7 +7,7 @@ nickname: "efficient-simulation"
 journal: "Methodology and Computing in Applied Probability "
 volume: 16
 issue: 2
-pages: 465
+pages: "465"
 authors: "Tim Brereton, Ole Stenzel, Björn Baumeier, Denis Andrienko, Volker Schmidt & Dirk Kroese "
 image: /assets/images/papers/efficient-simulation.png
 svgimage: /assets/images/papers/efficient-simulation.svg

@@ -7,7 +7,7 @@ nickname: "nanotubes"
 journal: "Physical Review B"
 volume: 76
 issue: 8
-pages: 085407
+pages: "085407"
 authors: "Björn Baumeier, Peter Krüger, and Johannes Pollmann"
 image: /assets/images/papers/nanotubes.png
 svgimage: /assets/images/papers/nanotubes.svg

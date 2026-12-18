@@ -7,7 +7,7 @@ nickname: "multiscale-singlet-triplet-dynamics"
 journal: "New J. Phys."
 volume: 22
 issue:
-pages: 033033
+pages: "033033"
 authors: "Jens Wehner, Björn Baumeier"
 image: /assets/images/papers/multiscale-singlet-triplet-dynamics.png
 svgimage: /assets/images/papers/multiscale-singlet-triplet-dynamics.svg

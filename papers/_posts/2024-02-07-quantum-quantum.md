@@ -7,7 +7,7 @@ nickname: "quantum-quantum"
 journal: "Journal of Chemical Theory and Computation"
 volume: 20
 issue:
-pages:  5451
+pages: "5451"
 authors: "Vivek Sundaram, Björn Baumeier"
 image: /assets/images/papers/quantum-quantum.png
 svgimage: /assets/images/papers/quantum-quantum.svg

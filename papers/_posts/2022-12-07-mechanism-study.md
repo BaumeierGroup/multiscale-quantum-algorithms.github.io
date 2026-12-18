@@ -7,7 +7,7 @@ nickname: "mechanism-study"
 journal: "J. Appl. Phys."
 volume: 132
 issue: 21
-pages: 215104
+pages: "215104"
 authors: "Haoxiang Zhao, Haibao Mu, Daning Zhang, Björn Baumeier, Huanmin Yao, Guangzhi Guo, Guanjun Zhang"
 image: /assets/images/papers/mechanism-study.png
 svgimage: /assets/images/papers/mechanism-study.svg

@@ -7,7 +7,7 @@ nickname: "delocalization"
 journal: Cell Reports Physical Science
 volume: 7
 issue: 3
-pages:  103176
+pages: "103176"
 authors: "Qing Zhou, Shiwei Ren, Björn Baumeier, Zhengran Yi, Yunqi Liu, Yan Zhao"
 image: /assets/images/papers/zhou-delocalization-2025.png
 svgimage: /assets/images/papers/zhou-delocalization-2025.svg

@@ -7,7 +7,7 @@ nickname: "charge-transport"
 journal: "J. Am. Chem. Soc."
 volume: 132
 issue: 233
-pages: 11702
+pages: "11702"
 authors: "Thorsten Vehoff, Björn Baumeier, Alessandro Troisi, and Denis Andrienko"
 image: /assets/images/papers/charge-transport.png
 svgimage: /assets/images/papers/charge-transport.svg

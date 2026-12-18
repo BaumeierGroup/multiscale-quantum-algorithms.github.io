@@ -7,7 +7,7 @@ nickname: "goos-haenchen"
 journal: "Optics Express"
 volume: 19
 issue: 16
-pages: 15482
+pages: "15482"
 authors: "Felix Huerkamp, Tamara A. Leskova, Alexei A. Maradudin, and Björn Baumeier"
 image: /assets/images/papers/goos-haenchen.png
 svgimage: /assets/images/papers/goos-haenchen.svg

@@ -2,7 +2,7 @@
 # Built by GitHub Pages (Jekyll). See README.md.
 
 title: Multiscale Quantum Algorithms
-tagline: Rigorous algorithms for quantum molecular science, from theory to simulation and emerging quantum platforms.
+tagline: Foundations and simulation of molecular and many-body quantum systems.
 url: https://www.multiscale-quantum-algorithms.org   # used by jekyll-seo-tag
 production_url: https://www.multiscale-quantum-algorithms.org   # used by sitemap.txt and feeds
 repository: BaumeierGroup/multiscale-quantum-algorithms.github.io
@@ -74,16 +74,3 @@ JB:
       width: 90
     linkedin:
       counter: right
-
-# Controlled list of publication topics, in the order the chips appear on /papers/.
-# Every paper's `tags:` should use only these names (1–3 per paper).
-paper_topics:
-  - "GW-BSE & excited states"
-  - "Embedding (QM/MM)"
-  - "Charge transport"
-  - "Electronic-structure theory"
-  - "Mathematics & stochastics"
-  - "Machine learning"
-  - "Polymers & soft matter"
-  - "Software"
-  - "Plasmonics & optics"

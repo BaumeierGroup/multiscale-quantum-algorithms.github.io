@@ -7,7 +7,7 @@ nickname: "stochastic-modeling"
 journal: "Physical Review B"
 volume: 86
 issue: 18
-pages: 184202
+pages: "184202"
 authors: "Björn Baumeier, Ole Stenzel, Carl Poelking, Denis Andrienko, and Volker Schmidt"
 image: /assets/images/papers/stochastic-modeling.png
 svgimage: /assets/images/papers/stochastic-modeling.svg

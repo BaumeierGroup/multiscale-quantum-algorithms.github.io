@@ -7,7 +7,7 @@ nickname: "votca"
 journal: "Journal of Mathematical Analysis and Applications"
 volume: 541
 issue: 2
-pages: 128688
+pages: "128688"
 authors: "Björn Baumeier, Onur Caylak, Carlo Mercuri, Mark Peletier, Georg Prokert, Wouter Scharpach"
 image: /assets/images/papers/scharpach-local-2024.png
 svgimage: /assets/images/papers/scharpach-local-2024.svg

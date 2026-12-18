@@ -7,7 +7,7 @@ nickname: "trap-identification"
 journal: "Phys. Rev. B"
 volume: 111
 issue:
-pages:  224209
+pages: "224209"
 authors: "Zhongquan Chen, Pim van der Hoorn, Björn Baumeier"
 image: /assets/images/papers/trap-identification.png
 svgimage: /assets/images/papers/trap-identification.svg

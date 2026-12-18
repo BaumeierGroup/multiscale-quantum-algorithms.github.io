@@ -7,7 +7,7 @@ nickname: "intermolecular-singlet-triplet"
 journal: "J. Chem. Theory Comput."
 volume: 13
 issue: 14
-pages: 1584
+pages: "1584"
 authors: "Jens Wehner and Björn Baumeier"
 image: /assets/images/papers/wehner-intermolecular-singlet-triplet.png
 svgimage: /assets/images/papers/wehner-intermolecular-singlet-triplet.svg

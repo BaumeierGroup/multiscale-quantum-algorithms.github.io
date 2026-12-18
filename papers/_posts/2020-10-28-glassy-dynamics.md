@@ -7,7 +7,7 @@ nickname: "glassy-dynamics"
 journal: "J. Stat. Mech."
 volume: 2020
 issue: 10
-pages: 103301
+pages: "103301"
 authors: "Rutger A. Biezemans, Simone Ciarella, Onur Caylak, Björn Baumeier, Liesbeth M. C. Janssen"
 image: /assets/images/papers/glassy-dynamics.png
 svgimage: /assets/images/papers/glassy-dynamics.svg

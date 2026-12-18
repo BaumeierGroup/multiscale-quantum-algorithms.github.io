@@ -7,7 +7,7 @@ nickname: "wasserstein-metric"
 journal: "Mach. Learn.: Sci. Technol."
 volume: 1
 issue: 3
-pages: 03LT01
+pages: "03LT01"
 authors: "Onur Caylak, Björn Baumeier, O. Anatole von Lilienfeld"
 image: /assets/images/papers/wasserstein-metric.png
 svgimage: /assets/images/papers/wasserstein-metric.svg

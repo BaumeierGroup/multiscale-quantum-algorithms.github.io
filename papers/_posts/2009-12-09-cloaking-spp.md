@@ -7,7 +7,7 @@ nickname: "cloaking-spp"
 journal: "Physical Review Letters"
 volume: 103
 issue: 24
-pages: 246803
+pages: "246803"
 authors: "Björn Baumeier, Tamara A. Leskova, and Alexei A. Maradudin"
 image: /assets/images/papers/cloaking-spp.png
 svgimage: /assets/images/papers/cloaking-spp.svg

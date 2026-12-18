@@ -39,7 +39,7 @@ navorder: 3
 </div>
 <div class="pub-chips" role="group" aria-label="Filter by topic">
   <button type="button" class="pub-chip active" data-tag="">All <span class="n">{{ site.categories.papers.size }}</span></button>
-  {% for t in site.paper_topics %}{% assign c = 0 %}{% for p in site.categories.papers %}{% if p.tags contains t %}{% assign c = c | plus: 1 %}{% endif %}{% endfor %}
+  {% for topic in site.data.topics %}{% assign t = topic.name %}{% assign c = 0 %}{% for p in site.categories.papers %}{% if p.tags contains t %}{% assign c = c | plus: 1 %}{% endif %}{% endfor %}
   <button type="button" class="pub-chip" data-tag="{{ t | escape }}">{{ t }} <span class="n">{{ c }}</span></button>{% endfor %}
 </div>
 <input id="pub-filter" class="form-control pub-filter" type="search" placeholder="Filter by title, author or journal…" aria-label="Filter publications">
@@ -100,6 +100,8 @@ navorder: 3
       s.addEventListener('click', function () { setTag(s.getAttribute('data-tag')); window.scrollTo({ top: 0, behavior: 'smooth' }); });
     });
     if (box) box.addEventListener('input', apply);
+    var h = decodeURIComponent(location.hash || '');
+    if (h.indexOf('#topic=') === 0) { setTag(h.slice(7)); }
   })();
 </script>
 <div class="bigspacer"></div>

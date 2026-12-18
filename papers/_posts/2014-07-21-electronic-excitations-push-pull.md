@@ -7,7 +7,7 @@ nickname: "excitations-push-pull"
 journal: "J. Chem. Theory Comput."
 volume: 10
 issue: 8
-pages: 3104
+pages: "3104"
 authors: "Björn Baumeier, Denis Andrienko, Michael Rohlfing"
 image: /assets/images/papers/excitations-push-pull.png
 svgimage: /assets/images/papers/excitations-push-pull.svg

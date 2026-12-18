@@ -7,7 +7,7 @@ nickname: "trap-identification"
 journal: "Phys. Rev. B"
 volume: 112
 issue:
-pages:  024202
+pages: "024202"
 authors: "Zhongquan Chen, Pim van der Hoorn, Björn Baumeier"
 image: /assets/images/papers/uncertainty-quantification.png
 svgimage: /assets/images/papers/uncertainty-quantification.svg

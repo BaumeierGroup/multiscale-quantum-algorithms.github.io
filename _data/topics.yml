@@ -1,0 +1,70 @@
+# Research topics. Used by the Publications page (topic filter) and the Research page.
+# - name:     must match the paper `tags:` exactly
+# - slug:     anchor on the Research page (/projects/#slug)
+# - research: true  -> shown as a research line on the Research page
+# - summary:  short description shown on the Research page
+# Order here = order of the filter chips and of the research lines.
+
+- name: "GW-BSE & excited states"
+  slug: gw-bse
+  research: true
+  summary: >-
+    We develop and apply many-body Green's function methods in the GW approximation with the
+    Bethe–Salpeter equation to describe charged and neutral excitations of molecules and molecular
+    materials: quasiparticle energies, optical spectra, excited-state geometries and couplings
+    between excitations. Much of this work is implemented in VOTCA-XTP.
+
+- name: "Embedding (QM/MM)"
+  slug: embedding
+  research: true
+  summary: >-
+    Excitations in real materials feel a complex, disordered environment. We couple GW-BSE to
+    polarizable classical models (QM/MM) and to quantum embedding schemes, including
+    projection-based quantum–quantum and quantum–quantum–classical approaches.
+
+- name: "Charge transport"
+  slug: charge-transport
+  research: true
+  summary: >-
+    We build multiscale models that connect molecular electronic structure to charge and exciton
+    transport in disordered organic semiconductors, from electronic couplings and energy landscapes
+    to kinetic Monte Carlo, graph-based analysis of transport networks, and comparison with experiment.
+
+- name: "Electronic-structure theory"
+  slug: electronic-structure
+  research: true
+  summary: >-
+    We work on the foundations of electronic-structure methods: density-functional theory, its
+    time-dependent extension coupled to nuclear dynamics, and the exact factorization of
+    many-body wavefunctions.
+
+- name: "Mathematics & stochastics"
+  slug: mathematics
+  research: true
+  summary: >-
+    We analyse the mathematical structure of the models we use (existence and uniqueness of
+    solutions, stochastic models of transport networks, efficient simulation of Markov chains,
+    uncertainty quantification) so that simulations are both rigorous and efficient.
+
+- name: "Machine learning"
+  slug: machine-learning
+  research: true
+  summary: >-
+    We use machine learning to accelerate expensive quantum calculations, for example to predict
+    quasiparticle energies, and develop molecular representations that are suited to learning.
+
+- name: "Polymers & soft matter"
+  slug: soft-matter
+  research: true
+  summary: >-
+    With classical molecular dynamics, force-field development and coarse-graining we study the
+    structure and dynamics of polymers, blends and other soft-matter systems, which also provide
+    the morphologies for our electronic-structure calculations.
+
+- name: "Software"
+  slug: software
+  research: false
+
+- name: "Plasmonics & optics"
+  slug: plasmonics
+  research: false

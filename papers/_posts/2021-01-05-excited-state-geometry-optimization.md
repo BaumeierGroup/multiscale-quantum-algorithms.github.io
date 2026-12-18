@@ -7,7 +7,7 @@ nickname: "excited-state-geometry-optimization"
 journal: "J. Chem. Theory Comput."
 volume: 17
 issue: 2
-pages: 879
+pages: "879"
 authors: "Onur Caylak, Björn Baumeier"
 image: /assets/images/papers/excited-state-geometry-optimization.png
 svgimage: /assets/images/papers/excited-state-geometry-optimization.svg

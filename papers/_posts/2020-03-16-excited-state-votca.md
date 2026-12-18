@@ -7,7 +7,7 @@ nickname: "excited-state-votca"
 journal: "J. Chem. Phys."
 volume: 152
 issue: 11
-pages: 114103
+pages: "114103"
 authors: "Gianluca Tirimbo, Vivek Sundaram, Onur Caylak, Wouter Scharpach, Javier Sijen, Christoph Junghans, Joshua Brown, Felipe Zapata Ruiz, Nicolas Renaud, Jens Wehner, Björn Baumeier"
 image: /assets/images/papers/excited-state-votca.png
 svgimage: /assets/images/papers/excited-state-votca.svg

@@ -32,117 +32,51 @@ categories:
 
 <div class="hugespacer"></div>
 
+<style>
+  .feed-item { margin-bottom: 14px; }
+  .feed-item .note-title { line-height: 1.3; }
+  .feed-kind { font-size: 0.75em; text-transform: uppercase; letter-spacing: .05em; color: #999; margin-right: 4px; }
+</style>
+{% assign latest = site.categories.news | concat: site.categories.blog | sort: "date" | reverse %}
 <div class="row">
-	<div class="col-md-4">
+	<div class="col-md-6">
+		<div class="head">Latest</div>
+		<div class="bigspacer"></div>
+		<div class="feedbox pad-left">
+			{% for item in latest limit:6 %}
+			<div class="feed-item">
+				<div class="note-title">
+					<i class="fa {% if item.categories contains 'blog' %}fa-comment-o{% else %}fa-bullhorn{% endif %} fa-fw"></i>
+					<a class="off" href="{{ item.url }}">{{ item.title }}</a>
+				</div>
+				<div class="smallnote">
+					<span class="feed-kind">{% if item.categories contains 'blog' %}Blog{% else %}News{% endif %}</span>
+					{{ item.date | date_to_string }}
+				</div>
+			</div>
+			{% endfor %}
+			<div class="smallnote"><a class="off" href="/news/">All news</a> · <a class="off" href="/blog/">All blog posts</a></div>
+		</div>
+		<div class="bigspacer"></div>
+	</div>
+	<div class="col-md-6">
 		<div class="head">
-			<a class="off" href="/news/">News</a>
+			<a class="off" href="/papers/">Publications</a>
 		</div>
 		<div class="bigspacer"></div>
 		<div class="feedbox pad-left">
-			{% for news in site.categories.news limit:4 %}
-			
-				{% for member in site.categories.team %}
-					{% if member.handle == news.author_handle %}
-						{% assign author = member %}
-					{% endif %}
-				{% endfor %}		
-				
-				<div class="note-title">
-					<i class="fa fa-bullhorn fa-fw"></i>
-					<a class="off" href="{{ news.url }}">
-					{{ news.title }}
-					</a>
-				</div>
-				<div class="note">
-					{{ news.content }}
-				</div>
-				<div class="smallspacer"></div>
-				<div class="smallnote">
-					Posted
-					{{ news.date | date_to_string }}
-					{% if author %}
-					by <a class="off" href="{{ author.url }}">{{ author.nickname }}</a>
-					{% endif %}						
-				</div>
-				<div class="spacer"></div>	
-				<div class="spacer"></div>				
-			{% endfor %}
-		</div>
-		<div class="bigspacer"></div>		
-	</div>
-	<div class="col-md-4">
-		<div class="head">
-			<a class="off" href="/blog/">Posts</a>
-		</div>
-		<div class="bigspacer"></div>
-		<div class="feedbox pad-left">
-			{% for post in site.categories.blog limit:4 %}
-			
-				{% for member in site.categories.team %}
-					{% if member.handle == post.author_handle %}
-						{% assign author = member %}
-					{% endif %}
-				{% endfor %}		
-				
-				<div class="note-title">
-					<i class="fa fa-comment-o fa-fw"></i>
-					<a class="off" href="{{ post.url }}">
-					{{ post.title }}
-					</a>
-				</div>
-				<div class="smallspacer"></div>
-				<div class="smallnote">
-					Posted
-					{{ post.date | date_to_string }}
-					{% if author %}
-					by <a class="off" href="{{ author.url }}">{{ author.nickname }}</a>
-					{% endif %}						
-				</div>
-				<div class="spacer"></div>	
-				<div class="spacer"></div>				
-			{% endfor %}
-		</div>
-		<div class="bigspacer"></div>		
-	</div>
-	<div class="col-md-4">
-		<div class="head">
-			<a class="off" href="/papers/">Publications
-			</a>
-		</div>
-		<div class="bigspacer"></div>
-		<div class="feedbox pad-left">		
 			{% for paper in site.categories.papers limit:4 %}
+			<div class="feed-item">
 				<div class="note-title">
 					<i class="fa fa-file-text-o fa-fw"></i>
-					{% if paper.preprint %}
-					Preprint: 
-					<a class="off" href="{{ paper.url }}">
-					{{ paper.title }}
-					</a>
-					{% else %}
-					<a class="off" href="{{ paper.url }}">
-					{{ paper.title }}
-					</a>
-					{% endif %}
-					<br/>
-					<div class='shortref note'>
-					{% include papers/cite.html paper=paper %}
-					</div>
+					{% if paper.preprint %}Preprint: {% endif %}<a class="off" href="{{ paper.url }}">{{ paper.title }}</a>
 				</div>
-				<div class="smallspacer"></div>
-				<div class="smallnote">
-					{% if paper.preprint %}
-					Posted
-					{% else %}
-					Published
-					{% endif %}
-					{{ paper.date | date_to_string }}
-				</div>
-				<div class="spacer"></div>	
-				<div class="spacer"></div>				
+				<div class="shortref note">{% include papers/cite.html paper=paper %}</div>
+			</div>
 			{% endfor %}
+			<div class="smallnote"><a class="off" href="/papers/">All publications</a></div>
 		</div>
-		<div class="bigspacer"></div>		
+		<div class="bigspacer"></div>
 	</div>
 </div>
 

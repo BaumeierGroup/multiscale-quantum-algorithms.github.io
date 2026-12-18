@@ -7,7 +7,7 @@ nickname: "improved-five-point-model"
 journal: "J. Chem. Phys."
 volume: 149
 issue: 22
-pages: 224507
+pages: "224507"
 authors: "Yuriy Khalak, Björn Baumeier, Mikko Karttunen"
 image: /assets/images/papers/khalak-improved-five-point-model-water.png
 svgimage: /assets/images/papers/khalak-improved-five-point-model-water.svg

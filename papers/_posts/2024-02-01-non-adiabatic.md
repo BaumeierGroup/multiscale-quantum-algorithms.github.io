@@ -7,7 +7,7 @@ nickname: "non-adiabatic"
 journal: "Journal of Chemical Theory and Computation"
 volume: 20
 issue: 11
-pages: 4605
+pages: "4605"
 authors: "Gianluca Tirimbo, Björn Baumeier"
 image: /assets/images/papers/non-adiabatic.png
 svgimage: /assets/images/papers/non-adiabatic.svg

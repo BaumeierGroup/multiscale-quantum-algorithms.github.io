@@ -7,7 +7,7 @@ nickname: "design-rules"
 journal: "J. Am. Chem. Soc."
 volume: 134
 issue: 33
-pages: 13818
+pages: "13818"
 authors: "Falk May, Mustapha Al-Helwi, Björn Baumeier, Wolfgang Kowalsky, Evelyn Fuchs, Christian Lennartz, and Denis Andrienko"
 image: /assets/images/papers/design-rules.png
 svgimage: /assets/images/papers/design-rules.svg

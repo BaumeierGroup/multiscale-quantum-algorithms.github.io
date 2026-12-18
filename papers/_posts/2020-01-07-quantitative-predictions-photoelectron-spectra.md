@@ -7,7 +7,7 @@ nickname: "quantitative-predictions-photoelectron-spectra"
 journal: "Phys. Rev. B"
 volume: 101
 issue: 3
-pages: 035402
+pages: "035402"
 authors: "Gianluca Tirimbo, Xander de Vries, Christ H. L. Weijtens, Peter A. Bobbert, Tobias Neumann, Reinder Coehoorn, Björn Baumeier"
 image: /assets/images/papers/quantitative-predictions-photoelectron-spectra.png
 svgimage: /assets/images/papers/quantitative-predictions-photoelectron-spectra.svg

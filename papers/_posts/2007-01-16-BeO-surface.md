@@ -8,7 +8,7 @@ nickname: "BeO-surface"
 journal: "Physical Review B"
 volume: 75
 issue: 4
-pages: 045323
+pages: "045323"
 authors: "Björn Baumeier, Peter Krüger, and Johannes Pollmann"
 image: /assets/images/papers/BeO-surface.png
 svgimage: /assets/images/papers/BeO-surface.svg

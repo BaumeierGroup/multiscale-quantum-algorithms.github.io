@@ -7,7 +7,7 @@ nickname: "coarse-grained-modeling-cell-division"
 journal: "Soft Materials"
 volume: 18
 issue: 2
-pages: 150
+pages: "150"
 authors: "Pranav Madhikar, Jan Astrom, Jan Westerholm, Björn Baumeier, Mikko Karttunen"
 image: /assets/images/papers/coarse-grained-modeling-cell-division.png
 svgimage: /assets/images/papers/coarse-grained-modeling-cell-division.svg

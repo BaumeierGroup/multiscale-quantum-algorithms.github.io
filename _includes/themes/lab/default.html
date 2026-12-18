@@ -145,5 +145,13 @@
     <!-- Placed at the end of the document so the pages load faster -->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
     <script src="{{ ASSET_PATH }}/bootstrap/js/bootstrap.min.js"></script>
-  </body>
+  <script id="navbar-offset">
+  (function () {
+    var nav = document.querySelector('.navbar-fixed-top'), box = document.querySelector('body > .container');
+    if (!nav || !box) return;
+    function fit() { box.style.paddingTop = (nav.offsetHeight + 10) + 'px'; }
+    fit(); window.addEventListener('resize', fit); window.addEventListener('load', fit);
+  })();
+</script>
+</body>
 </html>

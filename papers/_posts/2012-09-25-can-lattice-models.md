@@ -7,7 +7,7 @@ nickname: "can-lattice-models"
 journal: "Physical Review Letters"
 volume: 109
 issue: 13
-pages: 136401
+pages: "136401"
 authors: "Falk May, Björn Baumeier, Christian Lennartz, and Denis Andrienko"
 image: /assets/images/papers/can-lattice-models.png
 svgimage: /assets/images/papers/can-lattice-models.svg

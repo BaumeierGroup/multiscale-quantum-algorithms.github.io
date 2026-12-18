@@ -7,7 +7,7 @@ nickname: "ab-initio-excitons"
 journal: "Adv. Phys. X"
 volume: 6
 issue: 1
-pages: 1912638
+pages: "1912638"
 authors: "Gianluca Tirimbo, Björn Baumeier"
 image: /assets/images/papers/ab-initio-excitons.png
 svgimage: /assets/images/papers/ab-initio-excitons.svg

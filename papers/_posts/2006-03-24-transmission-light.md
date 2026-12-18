@@ -7,7 +7,7 @@ nickname: "transmission-light"
 journal: "J. Opt. A: Pure Appl. Opt."
 volume: 8
 issue: 4
-pages: S191
+pages: "S191"
 authors: "Björn Baumeier, Tamara A. Leskova, and Alexei A. Maradudin"
 image: /assets/images/papers/transmission-light.png
 svgimage: /assets/images/papers/transmission-light.svg

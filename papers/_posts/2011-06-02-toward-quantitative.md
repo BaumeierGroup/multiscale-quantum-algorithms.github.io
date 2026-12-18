@@ -7,7 +7,7 @@ nickname: "toward-quantitative"
 journal: "J. Chem. Theory Comput."
 volume: 7
 issue: 8
-pages: 2549
+pages: "2549"
 authors: "Milind Misra, Denis Andrienko, Björn Baumeier, Jean-Loup Faulon, and O. Anatole von Lilienfeld"
 image: /assets/images/papers/toward-quantitative.png
 svgimage: /assets/images/papers/toward-quantitative.svg

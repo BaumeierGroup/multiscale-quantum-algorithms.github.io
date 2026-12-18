@@ -7,7 +7,7 @@ nickname: "alkali-metal"
 journal: "Physical Review B"
 volume: 78
 issue: 12
-pages: 125111
+pages: "125111"
 authors: "Björn Baumeier, Peter Krüger, Johannes Pollmann, and Grigori V. Vajenine"
 image: /assets/images/papers/alkali-metal.png
 svgimage: /assets/images/papers/alkali-metal.svg

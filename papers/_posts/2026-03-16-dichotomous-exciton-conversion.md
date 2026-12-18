@@ -7,7 +7,7 @@ nickname: "dichotomous-exciton-conversion"
 journal: J. Phys. Chem. B
 volume: 130
 issue: 12
-pages: 3560
+pages: "3560"
 authors: "Vivek Sundaram and Björn Baumeier"
 image: /assets/images/papers/dichotomous-exciton-conversion-2025.png
 svgimage: /assets/images/papers/dichotomous-exciton-conversion-2025.svg

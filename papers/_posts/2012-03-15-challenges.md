@@ -7,7 +7,7 @@ nickname: "challenges"
 journal: "J. Mat. Chem."
 volume: 22
 issue: 2
-pages: 10971
+pages: "10971"
 authors: "Björn Baumeier, Falk May, Christian Lennartz, Denis Andrienko"
 image: /assets/images/papers/challenges.png
 svgimage: /assets/images/papers/challenges.svg

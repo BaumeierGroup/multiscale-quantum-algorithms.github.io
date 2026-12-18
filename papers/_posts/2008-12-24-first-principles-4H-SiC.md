@@ -8,7 +8,7 @@ nickname: "first-principles-4H-SiC"
 journal: "Physical Review B"
 volume: 78
 issue: 24
-pages: 245318
+pages: "245318"
 authors: "Björn Baumeier, Peter Krüger, and Johannes Pollmann"
 image: /assets/images/papers/first-principles-4H-SiC.png
 svgimage: /assets/images/papers/first-principles-4H-SiC.svg

@@ -7,7 +7,7 @@ nickname: "insight-kinetics"
 journal: "Macromolecules"
 volume: 52
 issue: 8
-pages: 3049
+pages: "3049"
 authors: "René P. M. Lafleur, Sandra M. C. Schoenmakers, Pranav Madhikar, Davide Bochicchio, Björn Baumeier, Anja R. A. Palmans, Giovanni M. Pavan, and E. W. Meijer"
 image: /assets/images/papers/lafleur-insights-kinetics.png
 svgimage: /assets/images/papers/lafleur-insights-kinetics.svg

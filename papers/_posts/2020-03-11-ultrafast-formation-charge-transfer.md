@@ -7,7 +7,7 @@ nickname: "ultrafast-formation-charge-transfer"
 journal: "J. Phys. Chem. B"
 volume: 124
 issue: 13
-pages: 2643
+pages: "2643"
 authors: "Swapnil Baral, Matthew Phillips, Han Yan, Joseph Avenso, Lars Gundlach, Björn Baumeier, Edward Lyman"
 image: /assets/images/papers/ultrafast-formation-charge-transfer.png
 svgimage: /assets/images/papers/ultrafast-formation-charge-transfer.svg

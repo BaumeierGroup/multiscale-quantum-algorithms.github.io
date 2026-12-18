@@ -7,7 +7,7 @@ nickname: "two-channels"
 journal: "Adv. Energy Mater."
 volume: 4
 issue: 2
-pages: 1300640
+pages: "1300640"
 authors: "Ian A. Howard, Michael Meister, Björn Baumeier, Henrike Wonneberger, Neil Pschirer, Rüdiger Sens, Ingmar Bruder, Chen Li, Klaus Müllen, Denis Andrienko, Frédéric Laquai"
 image: /assets/images/papers/two-channels.png
 svgimage: /assets/images/papers/two-channels.svg

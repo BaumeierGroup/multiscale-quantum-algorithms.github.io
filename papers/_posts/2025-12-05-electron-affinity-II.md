@@ -7,7 +7,7 @@ nickname: "electron-affinity-II"
 journal: Phys. Rev. B
 volume: 112
 issue:
-pages:  224203
+pages: "224203"
 authors: "Gianluca Tirimbo, O. Nagaoka, S. Fukushima, Clint van Hoesel, Hiroyuki Yoshida, Reinder Coehoorn, and Björn Baumeier"
 image: /assets/images/papers/tirimbo-electron-affinity-2025.png
 svgimage: /assets/images/papers/tirimbo-electron-affinity-2025.svg

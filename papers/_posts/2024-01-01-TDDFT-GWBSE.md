@@ -7,7 +7,7 @@ nickname: "TDDFT-GWBSE"
 journal: "in Comprehensive Computational Chemistry (First Edition), edited by Manuel Yáñez, Russell J. Boyd, Elsevier"
 volume: 4
 issue:
-pages: 84-115
+pages: "84-115"
 authors: "Wouter Scharpach, Zhongquan Chen, Vivek Sundaram, Björn Baumeier"
 image: /assets/images/papers/TDDFT-GWBSE.png
 svgimage: /assets/images/papers/TDDFT-GWBSE.svg

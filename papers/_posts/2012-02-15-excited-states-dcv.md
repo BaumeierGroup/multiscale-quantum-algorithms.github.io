@@ -7,7 +7,7 @@ nickname: "excited-states-dcv"
 journal: "J. Chem. Theory Comput."
 volume: 8
 issue: 3
-pages: 997
+pages: "997"
 authors: "Björn Baumeier, Denis Andrienko, Yuchen Ma, Michael Rohlfing"
 image: /assets/images/papers/excited-states-dcv.png
 svgimage: /assets/images/papers/excited-states-dcv.svg

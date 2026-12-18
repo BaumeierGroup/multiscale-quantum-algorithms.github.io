@@ -7,7 +7,7 @@ nickname: "evolutionary-approach"
 journal: "J. Chem. Theory Comput."
 volume: 15
 issue: 3
-pages: 1777
+pages: "1777"
 authors: "Onur Caylak, Anil Yaman*, and Björn Baumeier"
 image: /assets/images/papers/caylak-evolutionary-approach.png
 svgimage: /assets/images/papers/caylak-evolutionary-approach.svg

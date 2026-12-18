@@ -7,7 +7,7 @@ nickname: "microscopic-simulations"
 journal: "J. Chem. Theory Comput."
 volume: 7
 issue: 10
-pages: 3335
+pages: "3335"
 authors: "Victor Rühle, Alexander Lukyanov, Falk May, Manuel Schrader, Thorsten Vehoff, James Kirkpatrick, Björn Baumeier, and Denis Andrienko"
 image: /assets/images/papers/microscopic-simulations.png
 svgimage: /assets/images/papers/microscopic-simulations.svg

@@ -7,7 +7,7 @@ nickname: "synergistic-interface-effects"
 journal: "Journal of Physical Chemistry B"
 volume: 129
 issue: 17
-pages:  4216
+pages: "4216"
 authors: "Haoxiang Zhao, Lixuan An, Daning Zhang, Xiong Yang, Huanmin Yao, Guanjun Zhang, Haibao Mu, Björn Baumeier"
 image: /assets/images/papers/synergistic-interface-effects.png
 svgimage: /assets/images/papers/synergistic-interface-effects.svg

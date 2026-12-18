@@ -7,7 +7,7 @@ nickname: "observing-charge-dynamics"
 journal: "J. Phys. Chem. C"
 volume: 117
 issue: 18
-pages: 9171
+pages: "9171"
 authors: "Michael Meister, Björn Baumeier, Neil Pschirer, Rüdiger Sens, Ingmar Bruder, Frédéric Laquai, Denis Andrienko, and Ian A. Howard"
 image: /assets/images/papers/observing-charge-dynamics.png
 svgimage: /assets/images/papers/observing-charge-dynamics.svg

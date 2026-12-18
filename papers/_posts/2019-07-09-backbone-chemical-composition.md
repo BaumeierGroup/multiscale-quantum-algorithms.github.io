@@ -7,7 +7,7 @@ nickname: "backbone-chemical-composition"
 journal: "Macromolecules"
 volume: 52
 issue: 14
-pages: 5307
+pages: "5307"
 authors: "Nancy C. Forero, Björn Baumeier, Kurt Kremer"
 image: /assets/images/papers/forero-backbone-chemical-composition.png
 svgimage: /assets/images/papers/forero-backbone-chemical-composition.svg

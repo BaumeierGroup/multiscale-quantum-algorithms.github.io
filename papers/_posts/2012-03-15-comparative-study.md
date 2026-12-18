@@ -7,7 +7,7 @@ nickname: "comparative-study"
 journal: "J. Am. Chem. Soc."
 volume: 134
 issue: 13
-pages: 6052
+pages: "6052"
 authors: "Manuel Schrader, Roland Fitzner, Moritz Hein, Chris Elschner, Björn Baumeier, Karl Leo, Moritz Riede, Peter Bäuerle, and Denis Andrienko"
 image: /assets/images/papers/comparative-study.png
 svgimage: /assets/images/papers/comparative-study.svg
