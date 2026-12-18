@@ -2,6 +2,10 @@
 # Fields: name, title, year, pdf (optional; path or URL).
 
 master:
+  - name: "Casper Stegers"
+    title: "From image morphology to representative volume elements"
+    year: 2025
+    pdf: https://pure.tue.nl/ws/files/383972976/Stegers_C.pdf
   - name: "Finn Sherry"
     title: "Self-healing of comb polymer vitrimers"
     year: 2023
@@ -13,7 +17,7 @@ master:
   - name: "Robin Persoons"
     title: "Using the Variational Quantum Eigensolver to go from Hartree-Fock to Full Configuration Interaction using a Hartree-Fock Superposition method on the H2O molecule"
     year: 2021
-    pdf: /assets/pdfs/master/0903095_Persoons_R.D.L._MSc_thesis_MAP.pdf
+    pdf: https://pure.tue.nl/ws/files/188047997/0903095_Persoons_R.D.L._MSc_thesis_MAP.pdf
   - name: "Ruben Gerritsen"
     title: "Multiscale Modelling of Transient Absorption in Disordered Organic Molecular Systems"
     year: 2020
@@ -28,6 +32,10 @@ master:
     pdf: /assets/pdfs/master/Sijen_J.pdf
 
 bachelor:
+  - name: "Renārs Paiders"
+    title: "Kinetic Monte Carlo approach to Molecular Charge Transport Networks with time non-homogeneous transition rates"
+    year: 2026
+    pdf: /assets/pdfs/bachelor/BEP_Paiders.pdf
   - name: "Thomas Gijsbers"
     title: "The Effect of Electrode Extended KMC Simulations for Disordered Organic Semiconductors"
     year: 2024
@@ -58,7 +66,7 @@ bachelor:
   - name: "Bram Luttik"
     title: "An Introductory Mathematical Overview of the Schrödinger Model of Quantum Mechanics"
     year: 2021
-    pdf: /assets/pdfs/bachelor/Luttik.pdf
+    pdf: https://pure.tue.nl/ws/files/187579020/Luttik.pdf
   - name: "Lieke Verhoeven"
     title: "Coarse-graining of density functional theory"
     year: 2019
