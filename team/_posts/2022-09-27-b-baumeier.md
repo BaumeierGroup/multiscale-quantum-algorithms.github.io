@@ -9,7 +9,6 @@ bluesky: treeeggs
 github: baumeier
 scholar: qMmbzsoAAAAJ
 image: /assets/images/team/b-baumeier-2022.jpg
-#cv: /assets/pdfs/drummond-cv.pdf
 alum: false
 ---
 I earned my Diploma (2005) and PhD (2009) in Physics from the Westfälische Wilhelms-Universität Münster (Germany), focusing on self-interaction corrections to density-functional theory in Johannes Pollmann's group at the Institute of Solid State Theory. A postdoctoral fellowship from the German Academic Exchange Service allowed me to work with Alexei Maradudin at University of California Irvine (USA) on optical interactions and scattering at nonideal surfaces. I then joined the Polymer Theory group of Kurt Kremer at the Max Planck Institute for Polymer Research in Mainz (Germany) to work on multiscale simulations in soft matter. After six years, first as a research associate and later as project leader "Computational Chemistry", I moved to starts as Assistant Professor at Eindhoven University of Technology in September 2015. In 2020, I was promoted to Associate Professor.

@@ -6,7 +6,6 @@ nickname: Jolijn
 handle: jolijn
 email: j.m.c.dellevoet@tue.nl
 image: /assets/images/team/j-dellevoet.jpg
-#cv: /assets/pdfs/drummond-cv.pdf
 alum: false
 ---
 

@@ -5,9 +5,8 @@ position: PhD
 nickname: Pranav
 handle: pranav
 image: /assets/images/team/p-madhikar.jpg
-#cv: /assets/pdfs/drummond-cv.pdf
 thesis: Molecular dynamics modelling of the mechanics of cells
-thesis-pdf: /assets/pdfs/p-madhikar-phd.pdf
+thesis-pdf: https://pure.tue.nl/ws/files/124539635/20190528_Madhikar.pdf
 alum: true
 ---
 

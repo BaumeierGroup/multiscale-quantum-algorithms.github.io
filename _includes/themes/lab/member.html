@@ -49,7 +49,7 @@
 		<div class="pad-left note">
 			<div class="smallspacer"></div>
 			<i class="fa fa-file-text-o fa-fw"></i>			
-			<a class="off" href="{{ member.thesis-pdf }}">{{ member.thesis }}</a>
+			{% if member.thesis-pdf %}<a class="off" href="{{ member.thesis-pdf }}">{{ member.thesis }}</a>{% else %}{{ member.thesis }}{% endif %}
 		</div>		
 		<div class="bigspacer"></div>		
 		{% endif %}	  		

@@ -1,14 +1,25 @@
-_site/*
-_theme_packages/*
+# Jekyll build output and caches
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+vendor/
+.bundle/
 
-drummondlab.sublime-project
-drummondlab.sublime-workspace
+# Local, never published
+_private/
 
-Gemfile.lock
-Thumbs.db
+# Editor / OS clutter and backups
+*.bak
+*~
+*.swp
 .DS_Store
-
-!.gitkeep
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
 
 .rbenv-version
 .rvmrc
+!.gitkeep
+
+Gemfile.lock

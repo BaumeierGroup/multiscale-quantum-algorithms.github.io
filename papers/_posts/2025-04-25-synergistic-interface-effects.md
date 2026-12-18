@@ -11,29 +11,29 @@ pages:  4216
 authors: "Haoxiang Zhao, Lixuan An, Daning Zhang, Xiong Yang, Huanmin Yao, Guanjun Zhang, Haibao Mu, Björn Baumeier"
 image: /assets/images/papers/synergistic-interface-effects.png
 svgimage: /assets/images/papers/synergistic-interface-effects.svg
-redirect_from: 
+redirect_from:
 fulltext: https://pubs.acs.org/doi/10.1021/acs.jpcb.4c08661
 pdflink: /assets/pdfs/zhao-synergistic-interface-effects-2024.pdf
-github: 
-pmid: 
-pmcid: 
-f1000: 
-doi: 
-dryad_doi: 
-figshare_doi: 
-altmetric_id: 
+github:
+pmid:
+pmcid:
+f1000:
+doi:
+dryad_doi:
+figshare_doi:
+altmetric_id:
 category: paper
 # Note: 'published' is a Jekyll keyword and does not refer to whether the paper is published, but rather to whether this Markdown should be part of the rendered site.
 published: true
 preprint: false
-embargo: false	
+embargo: false
 peerreview: true
 review: true
 tags: [dft, dielectic materials, QMMM, charge transport]
 ---
 {% include JB/setup %}
 
-# Abstract 
+# Abstract
 
 The rapid development of modern energy applications drives an urgent need to enhance the
 dielectric strength of energy storage dielectrics for higher power density. Interface design is a

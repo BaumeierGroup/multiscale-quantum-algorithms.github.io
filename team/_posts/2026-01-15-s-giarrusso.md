@@ -6,7 +6,6 @@ nickname: Sara
 handle: sara
 email: s.giarrusso1@tue.nl
 image: /assets/images/team/s-giarrusso-2026.jpg
-#cv: /assets/pdfs/drummond-cv.pdf
 alum: false
 ---
 As of January 2026, I joined CASA and the Department of Mathematics and Computer Science at TU/e as an Assistant Professor. My research lies at the interface between physics, chemistry, and mathematics, and aims at developing reliable and practical methods to describe electronic structure from a density-functional-theory standpoint. In particular, I focus on the strictly-correlated-electrons and exact-factorization frameworks, as well as on adiabatic-connection methods.
